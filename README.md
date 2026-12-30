@@ -1,10 +1,20 @@
-# FrameLoom 0.2.3
+# FrameLoom · Turn a script into an animated MP4 offline on Windows
 
 [简体中文](README.zh-CN.md) · [Windows portable build and source](https://github.com/382985393-source/frameloom/releases/tag/v0.2.3) · [Release notes](CHANGELOG.md)
 
 **Prerelease** · Download FrameLoom-0.2.3-win-x64.zip, verify its SHA-256 against SHA256SUMS.txt, extract it and run FrameLoom.exe.
 
-An offline Windows x64 animation editor with 133 templates. Create a 1–12 shot video using your script, templates, motion graphics and photos. Edit captions, change live scene labels, add an image and narration, and export a 16:9 or 9:16 MP4. No account, API key or model service is required.
+## How do I turn a script into a vertical MP4 with captions?
+
+In FrameLoom, press Ctrl+N and paste one shot per line, from 1 to 12 shots. Choose a 9:16 canvas, adjust animation, captions and system narration for each shot, preview the result and export the MP4. Use 16:9 for landscape video.
+
+### Where do the visuals come from?
+
+FrameLoom v0.2.3 matches keywords to existing animation clips and animated text. Pick replacements from 133 templates or add your own images. Editing and export run locally without an online model account or API key.
+
+### Which Windows systems can run FrameLoom?
+
+Use Windows 10 or 11 x64 with the WebView2 Runtime and .NET Framework 4.8 installed. Extract the complete portable Windows ZIP and open FrameLoom.exe for the English interface.
 
 ## Start
 
