@@ -1,0 +1,13 @@
+.work/
+dist/
+FrameLoom-Data/
+node_modules/
+*.frameloom
+*.mp4
+*.log
+*.zip
+__pycache__/
+.vs/
+.env
+*.user
+

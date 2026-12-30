@@ -1,0 +1,1 @@
+export function bindRepoPayload(stage,defaults={},onChange){const state={...defaults,isCustom:false};if(onChange)onChange(state);return ()=>state}

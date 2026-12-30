@@ -1,0 +1,58 @@
+'use strict'
+const {verify}=require('./env.cjs')
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path')
+const out=path.resolve('.work/qa','workspace-'+Date.now())
+fs.mkdirSync(out,{recursive:true});console.log(out)
+const checks=[]
+function check(name,result){assert.ok(result,name);checks.push(name)}
+verify(async(p,origin)=>{
+ const click=selector=>p.locator(selector).click()
+ const photo=name=>p.screenshot({path:path.join(out,name+'.png')})
+ const evalUI=fn=>p.evaluate(fn)
+ try{
+  await p.goto(origin+'/index.html?lang=zh')
+  await p.waitForFunction(()=>typeof ready!=='undefined'&&ready&&!renderTask)
+  for(const lang of ['zh','en']){
+   if(lang==='en')await click('#language')
+   await p.setViewportSize({width:942,height:550})
+   await p.locator('#name').fill('An extremely long title 这里是一段很长的自定义工程名称 '.repeat(2).slice(0,60))
+   await p.locator('#name').press('Enter')
+   check(lang+' title fits',await evalUI(()=>document.querySelector('.docName').scrollWidth<=document.querySelector('.docName').clientWidth+1))
+   await click('#fileToggle')
+   check(lang+' file menu',await evalUI(()=>$('files').open&&['save','open','new','resetCopy','licenses'].every(i=>$(i).offsetHeight>24&&$(i).scrollWidth<=$(i).clientWidth)))
+   await photo(lang+'-files')
+   await p.keyboard.press('ArrowDown')
+   check(lang+' key navigation',await evalUI(()=>document.activeElement.id==='open'))
+   await p.keyboard.press('Escape')
+   check(lang+' escape',await evalUI(()=>!$('files').open&&document.activeElement.id==='fileToggle'))
+   await click('#fileToggle');await click('#screen')
+   check(lang+' dismiss outside',await evalUI(()=>!$('files').open))
+   await click('#fileToggle')
+   const chooser=p.waitForEvent('filechooser');await click('#open');const fc=await chooser
+   check(lang+' open',await fc.element().evaluate(e=>e.id==='projectFile'))
+   await fc.setFiles([])
+   await click('#subs');check(lang+' visibility off',await evalUI(()=>!project.subs))
+   await click('.captionTools label');check(lang+' visibility on',await evalUI(()=>project.subs))
+   await click('#styleControls summary')
+   await click('#resetStyle')
+   await p.waitForTimeout(100)
+   check(lang+' reachable styles',await evalUI(()=>['styleControls','position','backdrop','swatches','font'].every(id=>$(id).scrollWidth<=$(id).clientWidth+2)&&$('resetStyle').getBoundingClientRect().bottom<=innerHeight+2))
+   await photo(lang+'-styles')
+   await click('#styleControls summary')
+   await click('#sort');check(lang+' sort',await evalUI(()=>$('sort').getAttribute('aria-pressed')==='true'&&document.querySelector('#tiles [data-id]').dataset.id==='1'))
+   await click('#sort')
+   await click('#full')
+   check(lang+' full',await evalUI(()=>$('artboard').clientWidth>630&&!$('inspector').offsetWidth&&$('play').offsetHeight>0))
+   await click('#full')
+   await click('#create')
+   check(lang+' empty form',await evalUI(()=>$('creator').open&&$('clearScript').hidden&&$('cutCount').hidden&&$('cutList').querySelectorAll('button').length===0))
+   await click('#scriptExample')
+   check(lang+' content form',await evalUI(()=>!$('clearScript').hidden&&!$('cutCount').hidden&&$('generate').getBoundingClientRect().bottom<innerHeight))
+   await p.keyboard.press('Escape')
+   await p.waitForFunction(()=>!$('creator').open)
+   check(lang+' modal return',await evalUI(()=>document.activeElement.id==='create'))
+  }
+  console.log('passed',checks.length)
+ }catch(e){await photo('failed');console.log(checks.at(-1));throw e}
+ finally{fs.writeFileSync(path.join(out,'checks.json'),JSON.stringify(checks,null,2))}
+}).catch(e=>{process.exitCode=1;console.error(e.stack.slice(0,400))})

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' blob:; connect-src 'self' blob: data:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src blob: data:; frame-src 'self' about:; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>FrameLoom</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="studio.css">
+<script defer src="kit/mux.js"></script><script defer src="renderer.js"></script>
+<link rel="stylesheet" href="composer.css">
+<script defer src="sequence.js"></script><script defer src="motion.js"></script>
+<script defer src="icons.js"></script><script defer src="media.js"></script><script defer src="composer.js"></script><script defer src="studio.js"></script>
+</head>
+<body>
+<header>
+ <div class="topLeft row">
+  <div class="brand"><img src="logo.svg" alt=""><strong data-t="帧织|FrameLoom"></strong></div>
+  <details id="files">
+   <summary id="fileToggle"><span data-t="文件|File"></span><i data-icon="chevron"></i></summary>
+   <div class="fileList">
+    <button id="open"><i data-icon="folder"></i><span data-t="打开工程|Open project"></span><kbd>Ctrl O</kbd></button>
+    <button id="save"><i data-icon="save"></i><span data-t="保存工程|Save project"></span><kbd>Ctrl S</kbd></button>
+    <button id="resetCopy"><i data-icon="captions"></i><span data-t="恢复模板字幕|Restore captions"></span></button>
+    <button id="new"><i data-icon="reset"></i><span data-t="重置当前模板|Reset template"></span></button>
+    <hr>
+    <button id="licenses"><i data-icon="help"></i><span data-t="版权与许可|Licenses"></span></button>
+   </div>
+  </details>
+  <div class="row history"><button id="undo" data-icon="undo" data-tip="撤销  Ctrl+Z|Undo  Ctrl+Z"></button><button id="redo" data-icon="redo" data-tip="重做  Ctrl+Y|Redo  Ctrl+Y"></button></div>
+ </div>
+ <div class="docName"><label class="nameField"><input id="name" maxlength="60" spellcheck="false" data-tip="工程名称|Project name"><i data-icon="edit"></i></label><span id="saved" role="status"></span></div>
+ <div class="headActions">
+  <button id="help" data-icon="help" data-tip="使用帮助与许可|Help and licenses"></button>
+  <button id="language" data-tip="Switch to English|切换到中文">EN</button>
+  <button class="primary" id="export"><i data-icon="export"></i><span data-t="导出视频|Export video"></span></button>
+ </div>
+</header>
+<main>
+ <aside id="library">
+  <div class="libHead">
+   <button id="create" class="wide" data-tip="自定义生成  Ctrl+N|Create a custom video  Ctrl+N"><i data-icon="plus"></i><span data-t="自定义生成|Custom video"></span></button>
+   <button id="resume" class="text" hidden><i data-icon="film"></i><span></span><i data-icon="arrow"></i></button>
+   <label class="search"><i data-icon="search"></i><input type="search" id="find" maxlength="80" data-placeholder="搜索模板或编号|Search templates or ID"></label>
+   <div class="row filters">
+    <label class="dropdown"><select id="category" data-tip="模板分类|Template category"></select><i data-icon="chevron"></i></label>
+    <span class="count" id="count"></span>
+    <button class="push text" id="sort"><i data-icon="sort"></i></button>
+    <button id="likes" data-icon="heart" aria-pressed="false" data-tip="只看收藏|Favorites only"></button>
+   </div>
+  </div>
+  <div id="tiles"></div>
+ </aside>
+ <section class="center">
+  <div class="view" id="view">
+   <div id="artboard"><canvas id="screen" aria-label="Preview"></canvas></div>
+   <div id="busy" role="status"><i class="wheel"></i><span data-t="准备画面…|Loading scene…"></span><button id="retry" hidden data-t="重试|Retry"></button></div>
+   <div id="isolate" aria-hidden="true"></div>
+  </div>
+  <div class="transport">
+   <div class="row clock"><b id="now">00:00.0</b><span>/</span><span id="total"></span></div>
+   <div class="row playback"><button id="previous" data-tip="上一段|Previous segment" data-icon="prev"></button><button id="play" data-icon="play" data-tip="播放  空格|Play  Space"></button><button id="next" data-icon="next" data-tip="下一段|Next segment"></button></div>
+   <div class="row viewTools">
+    <div id="aspect" class="switch"><button data-ratio="16:9" data-tip="横屏|Landscape">16:9</button><button data-ratio="9:16" data-tip="竖屏|Portrait">9:16</button></div>
+    <button id="loop" data-icon="loop" data-tip="循环播放|Loop" aria-pressed="true"></button><button id="full" data-icon="expand" data-tip="大屏预览  F|Larger preview  F"></button></div>
+  </div>
+  <div class="timeline">
+   <div class="row tlhead"><h3 data-t="时间线|Timeline"></h3><span id="segments"></span>
+    <label class="push duration"><span data-t="总时长|Duration"></span><input id="length" type="number" min="3" max="120" step="1"><span data-t="秒|s"></span></label>
+   </div>
+   <div id="track">
+    <div id="ruler"></div><div id="frames"></div>
+    <div id="soundtrack" hidden></div>
+    <div id="needle"></div>
+    <input type="range" id="seek" min="0" max="10000" value="0" data-tip="拖动预览|Scrub">
+   </div>
+  </div>
+ </section>
+ <aside id="inspector">
+  <div class="tabs">
+   <button data-tab="captions" aria-pressed="true"><i data-icon="type"></i><span data-t="字幕|Captions"></span></button>
+   <button data-tab="visual"><i data-icon="image"></i><span data-t="画面|Visuals"></span></button>
+   <button data-tab="audio"><i data-icon="sound"></i><span data-t="声音|Audio"></span></button>
+  </div>
+  <div class="scroll">
+   <section id="captions">
+    <div class="block">
+     <div class="row captionTools">
+      <button class="toggle" aria-pressed="true" id="subs" data-tip="显示字幕|Show captions"></button>
+      <label for="subs" data-t="显示字幕|Show captions"></label>
+      <button class="text push" id="editShots" hidden><i data-icon="film"></i><span data-t="编辑分镜|Edit shots"></span></button>
+      <button class="text push" id="batch"><i data-icon="lines"></i><span data-t="批量编辑|Edit all"></span></button>
+     </div>
+     <div id="parts"></div>
+    </div>
+    <details id="styleControls">
+     <summary><span data-t="字幕样式|Caption style"></span><span class="styleSample push"><b id="ink"></b><span id="fontSample"></span></span><i data-icon="chevron"></i></summary>
+     <div class="styleBody">
+     <label class="field"><span data-t="字体|Font"></span><select id="font"><option value="sans" data-t="现代黑体|Sans serif"></option><option value="serif" data-t="典雅宋体|Serif"></option><option value="mono" data-t="等宽字体|Monospace"></option></select></label>
+     <label class="field"><span data-t="字号|Size"></span><input id="size" type="range" min="28" max="88" step="2"><output id="sizeOut"></output></label>
+     <div class="field"><span data-t="颜色|Color"></span><div id="swatches"></div><label id="custom"><i data-icon="drop"></i><input id="color" type="color" data-tip="自定义颜色|Custom color"></label></div>
+     <div class="field"><span data-t="位置|Position"></span><div class="switch grow" id="position"><button data-pos="top" data-t="顶部|Top"></button><button data-pos="middle" data-t="中间|Middle"></button><button data-pos="bottom" data-t="底部|Bottom"></button></div></div>
+     <div class="field"><span data-t="底色|Backdrop"></span><div class="switch grow" id="backdrop"><button data-bg="none" data-t="无|None"></button><button data-bg="shadow" data-t="阴影|Shadow"></button><button data-bg="box" data-t="色块|Box"></button></div></div>
+     <button id="resetStyle" class="text"><i data-icon="reset"></i><span data-t="恢复默认样式|Reset style"></span></button>
+     </div>
+    </details>
+   </section>
+   <section id="visual" hidden>
+    <div class="block">
+     <div class="row" id="pictureHeader"><h3 data-t="叠加图片|Image overlay"></h3><button class="text push" id="removeImage" data-t="移除|Remove"></button></div>
+     <button id="importImage" class="dropzone"><i data-icon="image"></i><span data-t="添加图片|Add image"></span><small>JPG / PNG / WebP · ≤ 10 MB</small></button>
+     <div id="picOptions">
+      <p id="picName" class="minor"></p>
+      <label class="field"><span data-t="宽度|Width"></span><input type="range" id="picWidth" min="5" max="100"><output></output></label>
+      <label class="field"><span data-t="透明度|Opacity"></span><input type="range" id="opacity" min="0" max="100"><output></output></label>
+      <div class="field"><span data-t="位置|Position"></span><div id="align"></div></div>
+      <p class="minor" data-t="可直接拖动画面中的图片。|Drag the image to move it."></p>
+     </div>
+    </div>
+    <div class="block">
+     <div class="row"><h3 data-t="画面文字|Scene text"></h3><button class="push" data-icon="reset" id="clearLabels" data-tip="还原画面文字|Reset scene text"></button></div>
+     <p class="minor" data-t="同名文字会一起替换。|Matching text changes together."></p>
+     <div id="labelList"></div>
+    </div>
+   </section>
+   <section id="audio" hidden>
+    <div class="block">
+     <div class="row" id="audioHeader"><h3 data-t="音轨|Soundtrack"></h3><button class="text push" id="removeAudio" data-t="移除|Remove"></button></div>
+     <button id="importAudio" class="dropzone"><i data-icon="sound"></i><span data-t="导入本地音频|Import audio"></span><small>WAV / MP3 / M4A · ≤ 30 MB</small></button>
+     <div id="audioOptions">
+      <p class="minor" id="audioName"></p>
+      <label class="field"><span data-t="音量|Volume"></span><input type="range" id="volume" min="0" max="100"><output></output></label>
+      <div class="row"><span data-t="循环音轨|Loop audio"></span><button class="toggle push" id="loopAudio" data-tip="循环音轨|Loop audio"></button></div>
+     </div>
+    </div>
+    <div class="block">
+     <h3 data-t="系统朗读|System narration"></h3>
+     <p class="minor" data-t="修改字幕或时长后请重新朗读。|Regenerate after changing text or timing."></p>
+     <select id="speaker" data-tip="选择语音|Voice"></select>
+     <button id="narrate" class="secondary wide"><i data-icon="mic"></i><span data-t="生成配音|Create narration"></span></button>
+     <p id="speechHint" class="minor"></p>
+    </div>
+   </section>
+  </div>
+ </aside>
+</main>
+<input id="audioFile" type="file" hidden accept=".wav,.mp3,.m4a">
+<input id="imageFile" type="file" hidden accept=".png,.jpg,.jpeg,.webp">
+<input id="projectFile" type="file" hidden accept=".frameloom,.json">
+<dialog id="creator" aria-labelledby="creatorTitle">
+ <div class="builderHead row">
+  <i data-icon="film"></i><h2 id="creatorTitle" data-t="自定义生成|Custom video"></h2>
+  <button class="push" id="closeCreate" data-icon="close" data-tip="关闭|Close"></button>
+ </div>
+ <div class="builderBody">
+  <section class="scriptBox">
+   <div class="row"><h3><label for="script" data-t="视频文案|Script"></label></h3>
+    <button class="text push" id="scriptExample" data-t="填入示例|Try example"></button>
+    <button class="text" id="clearScript" data-t="清空|Clear"></button>
+   </div>
+   <textarea class="entry" id="script" rows="6" spellcheck="false" data-placeholder="粘贴文案自动分镜，或每行写一个镜头。|Paste a script or write one shot per line."></textarea>
+   <div class="row importRow">
+    <button id="bulkPics" class="text"><i data-icon="image"></i><span data-t="导入图片|Import images"></span></button>
+    <span class="push" data-t="最多 12 镜 · 共 3–120 秒|1–12 shots · 3–120 s"></span>
+   </div>
+   <label class="builderField"><span data-t="视频名称|Title"></span><input id="scriptName" class="entry" maxlength="60" data-placeholder="使用第一句|Use the first line"></label>
+   <div class="builderField"><span data-t="画幅|Format"></span><div id="cutRatio" class="switch grow">
+    <button data-cut="16:9"><i data-icon="wide"></i>16:9</button><button data-cut="9:16"><i data-icon="tall"></i>9:16</button>
+   </div></div>
+   <label class="builderField"><span data-t="画面|Visuals"></span><select id="cutTheme"></select></label>
+   <label class="builderField"><span data-t="配音|Voice"></span><select id="cutVoice"></select></label>
+   <div class="builderNote" id="modeNote"></div>
+  </section>
+  <section class="cutPlan">
+   <div class="row"><h3 data-t="分镜预览|Storyboard"></h3><span id="cutCount" class="push"></span></div>
+   <div id="cutList"></div>
+  </section>
+ </div>
+ <div class="builderActions row">
+  <span id="cutError" role="status"></span>
+  <button id="fresh" class="text" hidden data-t="新建短片|Start over"></button>
+  <button id="cancelCreate" data-t="取消|Cancel"></button>
+  <button id="generate" class="primary"><i data-icon="play"></i><span data-t="生成并预览|Generate preview"></span></button>
+ </div>
+ <input id="cutFiles" type="file" multiple hidden accept=".png,.jpg,.jpeg,.webp">
+</dialog>
+<div id="toast" hidden role="status"></div>
+<dialog id="popup">
+ <div class="modalHead row"><h2 id="modalTitle"></h2><button id="close" class="push" data-icon="close" data-tip="关闭|Close"></button></div>
+ <div id="content"></div>
+ <div id="actions"></div>
+</dialog>
+</body></html>

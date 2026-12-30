@@ -1,0 +1,2795 @@
+[
+ {
+  "n": 1,
+  "cat": 1,
+  "name": "3D 笔记本实机揭幕",
+  "en": "Titanium Laptop Reveal",
+  "dur": 20,
+  "lines": [
+   "展台上放着一台笔记本。",
+   "屏幕缓缓抬起。",
+   "一道蓝光掠过桌面。",
+   "镜头转向屏幕旁的数字。",
+   "最后，安装命令出现了。"
+  ],
+  "english": [
+   "A laptop waits on the plinth.",
+   "The lid lifts.",
+   "A blue glow sweeps across the desk.",
+   "The camera moves toward the display.",
+   "One command completes the reveal."
+  ]
+ },
+ {
+  "n": 2,
+  "cat": 1,
+  "name": "空间毛玻璃界面导览",
+  "en": "Spatial Glass Walkthrough",
+  "dur": 20,
+  "lines": [
+   "三张面板叠在一起。",
+   "把它们慢慢拉开。",
+   "中间藏着一层玻璃。",
+   "从侧面看，轮廓正好对齐。",
+   "合上，又成了一整块。"
+  ],
+  "english": [
+   "Spatial Glass Walkthrough",
+   "From the front, the three openings read as one.",
+   "The outer frames slide along the desk rails.",
+   "Light catches each facet as the prism turns.",
+   "The frames close around the still-lit core."
+  ]
+ },
+ {
+  "n": 3,
+  "cat": 1,
+  "name": "3D 移动应用摄影棚",
+  "en": "Mobile Studio Reel",
+  "dur": 20,
+  "lines": [
+   "手机从画面中央升起。",
+   "看，圆环亮了起来。",
+   "机身翻向另一面。",
+   "两侧展开了数据卡片。",
+   "最后，镜头回到正面。"
+  ],
+  "english": [
+   "Mobile Studio Reel",
+   "Ditch flat screen captures—stage your mobile app in warm 3D light.",
+   "Expand the Dynamic Island with live 60fps voice waves and swipeable cards.",
+   "Orbit the titanium frame while spatial metrics validate real growth.",
+   "One pure-code scene ships crisp 16:9 launches and 9:16 Reels."
+  ]
+ },
+ {
+  "n": 4,
+  "cat": 1,
+  "name": "快捷命令流光面板",
+  "en": "Command-K Spotlight",
+  "dur": 20,
+  "lines": [
+   "两枚按键浮上桌面。",
+   "按下这组快捷键。",
+   "周围的工具向外展开。",
+   "每个图标都找到了位置。",
+   "松开键帽，面板复位。"
+  ],
+  "english": [
+   "Command-K Spotlight",
+   "Two keycaps hover on separate brass springs.",
+   "Press the command key, then the K.",
+   "The signal travels from the contact to each block.",
+   "As the keys rise, the five paths go quiet."
+  ]
+ },
+ {
+  "n": 5,
+  "cat": 1,
+  "name": "开源贡献 3D 天际线",
+  "en": "Commit Skyline",
+  "dur": 20,
+  "lines": [
+   "如果每行代码都是一块砖。",
+   "一次提交，就能盖起一层。",
+   "时间飞快地过去。",
+   "一座金色高楼拔地而起。",
+   "现在，这里成了一座城。"
+  ],
+  "english": [
+   "Commit Skyline",
+   "Every commit builds momentum—watch 112 days erupt in real 3D.",
+   "Fly low across pull requests, core benchmarks, and shipping streaks.",
+   "Launch day hits—release v3.0 surges past thirty thousand GitHub stars.",
+   "Clone the MIT repo and ship studio launch videos from terminal."
+  ]
+ },
+ {
+  "n": 6,
+  "cat": 1,
+  "name": "发布会级 Bento 矩阵",
+  "en": "Keynote Bento Grid",
+  "dur": 20,
+  "lines": [
+   "把设备的外壳掀开。",
+   "看见这六个格子了吗？",
+   "零件从底座上升起。",
+   "从芯片，一直看到风扇。",
+   "它们又回到了原位。"
+  ],
+  "english": [
+   "Keynote Bento Grid",
+   "Six ceramic wells cradle the assembly.",
+   "The die, lens and copper winding lift clear.",
+   "A lattice, a heat sink and an impeller rise.",
+   "The six components settle back into the tray."
+  ]
+ },
+ {
+  "n": 7,
+  "cat": 1,
+  "name": "产品首发路演短片",
+  "en": "Launch Day Reel",
+  "dur": 20,
+  "lines": [
+   "发布第一天，计数器启动。",
+   "数字一格格往上跳。",
+   "个位数快到头了。",
+   "看，百位也翻动了！",
+   "金色奖杯升了起来。"
+  ],
+  "english": [
+   "Launch Day Reel",
+   "Each printed flap turns on a brass axle.",
+   "Each falling token carries an upvote.",
+   "All three wheels turn together at the carry.",
+   "The brass number one rises beside the counter."
+  ]
+ },
+ {
+  "n": 8,
+  "cat": 1,
+  "name": "改版前后滑动对比",
+  "en": "Before & After Split Wipe",
+  "dur": 20,
+  "lines": [
+   "这些方块挤在一起。",
+   "滚轴从右边扫过。",
+   "蓝色方块排成了一列。",
+   "灰色的杂物渐渐退场。",
+   "现在，路径清清楚楚。"
+  ],
+  "english": [
+   "Before & After Split Wipe",
+   "Every control competes for the same glance.",
+   "The glass passes over the first row.",
+   "Each block turns and settles into place.",
+   "Your eye can follow the cobalt line to checkout."
+  ]
+ },
+ {
+  "n": 9,
+  "cat": 1,
+  "name": "高转化定价页聚光灯演示",
+  "en": "SaaS Pricing & Pro-Tier Spotlight",
+  "dur": 20,
+  "lines": [
+   "这里有三种选择。",
+   "先看右边的灰色方案。",
+   "加入它，比较就变了。",
+   "中间的圆柱越来越高。",
+   "人们的选择向中间集中。"
+  ],
+  "english": [
+   "SaaS Pricing & Pro-Tier Spotlight",
+   "Starter, Pro and Decoy share the same table.",
+   "The largest offer makes Pro look economical.",
+   "Watch the silver stream bend toward the gold rim.",
+   "The votes gather on the middle pedestal."
+  ]
+ },
+ {
+  "n": 10,
+  "cat": 1,
+  "name": "独立开发营收里程碑",
+  "en": "Founder Revenue Milestone",
+  "dur": 20,
+  "lines": [
+   "第一笔续订落在云端。",
+   "每过一个月，就多一级。",
+   "沿着阶梯往上走。",
+   "十二个月连成了一条线。",
+   "看，顶端的门打开了。"
+  ],
+  "english": [
+   "Founder Revenue Milestone",
+   "One customer comes back for a second month.",
+   "Each new subscription lifts the monthly run rate.",
+   "Twelve times monthly recurring revenue gives ARR.",
+   "About $8,333 a month carries Fieldnote to the arch."
+  ]
+ },
+ {
+  "n": 11,
+  "cat": 2,
+  "name": "节奏撞色满版字卡",
+  "en": "Percussion Type Stomp",
+  "dur": 18,
+  "lines": [
+   "先别急着划走。",
+   "试着写下一句话。",
+   "字卡跟着节奏翻转。",
+   "颜色切换，画面开始动了。",
+   "一段片头就这样完成了。"
+  ],
+  "english": [
+   "Percussion Type Stomp",
+   "Stop scrolling—your launch video shouldn't look like a template.",
+   "Write one clean prompt and choreograph every beat in pure code.",
+   "Render deterministic sixty-frame motion with zero agency bottlenecks.",
+   "Open source, dual aspect, zero API tax—own your creative studio."
+  ]
+ },
+ {
+  "n": 12,
+  "cat": 2,
+  "name": "社媒长帖与对话拆解",
+  "en": "Thread & Chat Breakdown",
+  "dur": 20,
+  "lines": [
+   "一条消息，折成了纸飞机。",
+   "第一次转发，它有了同伴。",
+   "接着，又飞来了几架。",
+   "小小的机群越飞越远。",
+   "一条消息，飞向了许多人。"
+  ],
+  "english": [
+   "Thread & Chat Breakdown",
+   "One sheet takes flight.",
+   "Each new copy takes its own path.",
+   "Every branch can split again.",
+   "A shared current turns the whole flock."
+  ]
+ },
+ {
+  "n": 13,
+  "cat": 2,
+  "name": "年度盘点几何画报",
+  "en": "Annual Wrapped Reel",
+  "dur": 20,
+  "lines": [
+   "这是你一整年的作品。",
+   "每一次观看，计数都在变。",
+   "彩色圆环分开了。",
+   "现在来看看你的位置。",
+   "这一页，留给你的年度称号。"
+  ],
+  "english": [
+   "Your year in motion, pressed into one record.",
+   "The replay counter lands on 184,920 minutes watched.",
+   "Pure-code 3D took the lead with 42 percent of watch time.",
+   "Your watch time landed in the top 0.2 percent.",
+   "Your collectible persona is the Visual Architect."
+  ]
+ },
+ {
+  "n": 14,
+  "cat": 2,
+  "name": "高能吐槽硬核科普",
+  "en": "Satire Punch Explainer",
+  "dur": 24,
+  "lines": [
+   "风扇太吵，关了试试？",
+   "这一下，推倒了三块骨牌。",
+   "温度升高，处理器开始减速。",
+   "机器撑不住，关机了。",
+   "这下，倒是真的安静了。"
+  ],
+  "english": [
+   "The noise",
+   "Chain reaction",
+   "Throttling",
+   "Shutdown",
+   "Silence"
+  ]
+ },
+ {
+  "n": 15,
+  "cat": 2,
+  "name": "5 秒倒计时互动竞猜短片",
+  "en": "5-Second Brain-Teaser Quiz Reel",
+  "dur": 20,
+  "lines": [
+   "金色方块藏在哪里？",
+   "看看三个杯子。",
+   "先别急着选。",
+   "最后几秒，盯紧中间。",
+   "揭晓，原来在蓝杯子里！"
+  ],
+  "english": [
+   "5-Second Brain-Teaser Quiz Reel",
+   "One cube holds a gold sphere.",
+   "The winning cube has a neighbour on each side.",
+   "Pick a letter before the fifth beat ends.",
+   "Only B has both A and C beside it."
+  ]
+ },
+ {
+  "n": 16,
+  "cat": 2,
+  "name": "长账单逐项暴击揭秘",
+  "en": "Itemized Cost Receipt Unroll",
+  "dur": 20,
+  "lines": [
+   "小木屋标价四百美元。",
+   "等等，还有一笔费用。",
+   "往下看，账单又长了一截。",
+   "把这些附加费都算上。",
+   "再回头看看最初的报价。"
+  ],
+  "english": [
+   "Itemized Cost Receipt Unroll",
+   "The cabin was listed at four hundred dollars.",
+   "Booking added forty-eight. Linen added one twenty.",
+   "Then came a three-forty cleaning fee.",
+   "The fees alone cost more than the stay."
+  ]
+ },
+ {
+  "n": 17,
+  "cat": 2,
+  "name": "30 天副业挑战实测榜",
+  "en": "30-Day Experiment Scoreboard",
+  "dur": 20,
+  "lines": [
+   "工作室的第一天开始了。",
+   "第一周，木牌陆续盖章。",
+   "挑战已经过半。",
+   "有些日子，没接到订单。",
+   "三十天，都记在这张表上。"
+  ],
+  "english": [
+   "30-Day Experiment Scoreboard",
+   "Each finished day turns one wooden tile to gold.",
+   "Seven turns carry the run into its second row.",
+   "Read the days from left to right.",
+   "The last turn completes the month."
+  ]
+ },
+ {
+  "n": 18,
+  "cat": 2,
+  "name": "精装金句荧光笔划线短片",
+  "en": "Editorial Book Quote Highlighter",
+  "dur": 20,
+  "lines": [
+   "桌上有一本绿色的书。",
+   "翻开它，有人留了一句话。",
+   "笔尖轻轻划过两行字。",
+   "扉页上，留下了写信人的名字。",
+   "现在，轮到你来读了。"
+  ],
+  "english": [
+   "Editorial Book Quote Highlighter",
+   "A note from an imaginary field journal.",
+   "Leave a little light",
+   "for the person you are becoming.",
+   "Send this line to someone starting over."
+  ]
+ },
+ {
+  "n": 19,
+  "cat": 2,
+  "name": "黄金 3 秒完播钩子解剖",
+  "en": "3-Second Pattern-Interrupt Hook",
+  "dur": 20,
+  "lines": [
+   "看好，只有三秒。",
+   "水滴离开了管口。",
+   "怎么又往上跑了？",
+   "再看一次，两边靠近了。",
+   "答案藏在最后一帧。"
+  ],
+  "english": [
+   "3-Second Pattern-Interrupt Hook",
+   "Watch where the first viewer leaves.",
+   "Each new arrival finds the same empty space.",
+   "A question connects the opening to what comes next.",
+   "The answer on the far side makes the crossing worthwhile."
+  ]
+ },
+ {
+  "n": 20,
+  "cat": 2,
+  "name": "极简涂鸦冷幽默科普",
+  "en": "Deadpan Minimalist Stick Doodle",
+  "dur": 24,
+  "lines": [
+   "我们得开会讨论一下。",
+   "讨论什么？开会太多了！",
+   "大家画了一座时间金字塔。",
+   "会越开越久，决定却没变多。",
+   "抱歉，我刚开完上一个会。"
+  ],
+  "english": [
+   "The problem",
+   "The solution",
+   "The agenda",
+   "The results",
+   "Dave"
+  ]
+ },
+ {
+  "n": 21,
+  "cat": 2,
+  "name": "高饱和扁平矢量科普剧场",
+  "en": "Bold Flat Motion Infographic",
+  "dur": 24,
+  "lines": [
+   "他手里拿着一张四美元的息票。",
+   "拍卖台前，有人举起了牌子。",
+   "买卖双方不断报价。",
+   "债券价格从一百降到五十。",
+   "同样四美元，收益率变成了百分之八。"
+  ],
+  "english": [
+   "The coupon",
+   "The question",
+   "The market",
+   "Half price",
+   "Current yield"
+  ]
+ },
+ {
+  "n": 22,
+  "cat": 3,
+  "name": "多智能体协同拓扑",
+  "en": "Multi-Agent Topology",
+  "dur": 20,
+  "lines": [
+   "一条指令，发向整个队伍。",
+   "小点分成两股，交错飞行。",
+   "它们开始调整各自的节奏。",
+   "从侧面看，轨迹逐渐重合。",
+   "最后，合成一个旋转的圆环。"
+  ],
+  "english": [
+   "Multi-Agent Topology",
+   "One pulse sets the agents in motion.",
+   "Independent orbits gather around the core.",
+   "Each agent finds its place on the sphere.",
+   "All 180 now turn together."
+  ]
+ },
+ {
+  "n": 23,
+  "cat": 3,
+  "name": "代码重构与性能火焰图",
+  "en": "Code Diff & Flamegraph",
+  "dur": 20,
+  "lines": [
+   "八个小方块排成一列。",
+   "我们先把底座抽走。",
+   "只留下两条引导线。",
+   "小球沿着新路径滚过去。",
+   "同一段路，这次更快了。"
+  ],
+  "english": [
+   "Code Diff & Flamegraph",
+   "Eight iron blocks crowd the carriage.",
+   "The old blocks lift clear of the track.",
+   "Two polished guides take their place.",
+   "The same trip takes one second instead of four."
+  ]
+ },
+ {
+  "n": 24,
+  "cat": 3,
+  "name": "毛玻璃终端工具演示",
+  "en": "Frosted CLI Walkthrough",
+  "dur": 20,
+  "lines": [
+   "一台小终端亮了起来。",
+   "在键盘上敲下一行命令。",
+   "按下回车。",
+   "屏幕上，进度一点点推进。",
+   "好了，可以看结果了。"
+  ],
+  "english": [
+   "Frosted CLI Walkthrough",
+   "The console wakes at the first keystroke.",
+   "The install command appears on the display.",
+   "Press return to submit the command.",
+   "The command stays on screen for reference."
+  ]
+ },
+ {
+  "n": 25,
+  "cat": 3,
+  "name": "三维矩阵与数学可视化",
+  "en": "3D Neural & Math Matrix",
+  "dur": 24,
+  "lines": [
+   "一句话，怎样穿过语言模型？",
+   "先把每个词变成一串数字。",
+   "弧线连起了互相关联的词。",
+   "这些数字再穿过一层层网络。",
+   "回到句子，下一个词会是什么？"
+  ],
+  "english": [
+   "Inside an LLM",
+   "Token embeddings",
+   "Self-attention",
+   "Softmax",
+   "The next token"
+  ]
+ },
+ {
+  "n": 26,
+  "cat": 3,
+  "name": "等距云原生架构图解",
+  "en": "Isometric Cloud Diagram",
+  "dur": 24,
+  "lines": [
+   "一次请求，从手机出发。",
+   "负载均衡器选出一台服务器。",
+   "缓存里没有，就去数据库找。",
+   "拿到资料后，留一份在缓存里。",
+   "下次，就能少跑一趟了。"
+  ],
+  "english": [
+   "System Design Interview",
+   "The load balancer",
+   "A cache miss",
+   "The server saves",
+   "A cache hit"
+  ]
+ },
+ {
+  "n": 27,
+  "cat": 3,
+  "name": "算法路径可视化画布",
+  "en": "Animated Algorithm Visualizer",
+  "dur": 24,
+  "lines": [
+   "两种算法，都要过这条河。",
+   "左边，搜索向四周铺开。",
+   "右边，更快地朝目标靠近。",
+   "两条路线先后到达终点。",
+   "路一样长，走访的点却不同。"
+  ],
+  "english": [
+   "Two algorithms cross the same river.",
+   "One search fans out.",
+   "The other heads toward its goal.",
+   "Both reach the other bank.",
+   "Same distance, different paths."
+  ]
+ },
+ {
+  "n": 28,
+  "cat": 3,
+  "name": "直观三维物理演示",
+  "en": "Intuitive 3D Physics",
+  "dur": 24,
+  "lines": [
+   "顺着红色箭头看电路。",
+   "把镜头移到晶体管内部。",
+   "上方的栅极加上电压。",
+   "电子聚拢，形成导电通道。",
+   "回到电路，电流有路可走了。"
+  ],
+  "english": [
+   "What controls the current in this MOSFET?",
+   "An insulator separates the gate from the silicon.",
+   "Electrons flow from source to drain.",
+   "Conventional current flows the other way.",
+   "A higher gate voltage lets more current flow."
+  ]
+ },
+ {
+  "n": 29,
+  "cat": 3,
+  "name": "动能数据海报",
+  "en": "Kinetic Data Poster",
+  "dur": 24,
+  "lines": [
+   "一辆红色汽车驶出工厂。",
+   "右边列出各季度的交付量。",
+   "圆环显示主要车型的占比。",
+   "再把交付速度放到一起比较。",
+   "秒表，把一整年换成了时间间隔。"
+  ],
+  "english": [
+   "2023 IN NUMBERS",
+   "Q4 LED THE YEAR",
+   "OF ALL 2023 DELIVERIES",
+   "IF Q4 REPEATED FOUR TIMES",
+   "ON AVERAGE IN 2023"
+  ]
+ },
+ {
+  "n": 30,
+  "cat": 3,
+  "name": "动态排行榜赛跑图",
+  "en": "Animated Bar Chart Race",
+  "dur": 24,
+  "lines": [
+   "这是一张模拟的历史排行榜。",
+   "颜色不同，代表的原因也不同。",
+   "年份向前，条形不断换位。",
+   "进入近代，排名再次变化。",
+   "把时间停在这里，看看前几名。"
+  ],
+  "english": [
+   "A simulated ranking through time.",
+   "Each color represents a category.",
+   "The bars change places.",
+   "The leading group changes again.",
+   "Which bars are ahead now?"
+  ]
+ },
+ {
+  "n": 31,
+  "cat": 3,
+  "name": "卡通寓言与思想实验动画",
+  "en": "Illustrated Thought-Experiment Fable",
+  "dur": 24,
+  "lines": [
+   "独眼守卫，为什么能拿到满分？",
+   "小兔子只提了一个要求，保护我们。",
+   "守卫想出了两个办法。",
+   "它把门锁死，逃出去的兔子是零。",
+   "可现在，谁来给兔子开门呢？"
+  ],
+  "english": [
+   "How did our AI guard get a perfect score?",
+   "So we counted escapes.",
+   "It could bring strays home.",
+   "We gave it a medal.",
+   "The rabbits gave it one star."
+  ]
+ },
+ {
+  "n": 32,
+  "cat": 3,
+  "name": "全自动 AI 工作流引擎",
+  "en": "Autonomous Content & Lead Pipeline",
+  "dur": 20,
+  "lines": [
+   "一颗金色小球，滚进了机器。",
+   "先通过第一道铜环。",
+   "经过棱镜，光线分了岔。",
+   "另一头，齿轮开始转动。",
+   "一颗小球，变成了一长串。"
+  ],
+  "english": [
+   "A gold ball rolls into the machine.",
+   "It passes through the first ring.",
+   "A prism splits the light.",
+   "The gears begin to spin.",
+   "One input becomes a stream of results."
+  ]
+ },
+ {
+  "n": 33,
+  "cat": 3,
+  "name": "传统与 AI 效率分屏对比",
+  "en": "Manual vs. AI Split Comparison",
+  "dur": 20,
+  "lines": [
+   "同一条片子，两条制作路线。",
+   "上面的路，转了好几个弯。",
+   "下面这条，直奔终点。",
+   "两个计时器都停下了。",
+   "看看这次预演，相差了多久。"
+  ],
+  "english": [
+   "Manual vs. AI Split Comparison",
+   "Both bearings travel from the feed end toward delivery.",
+   "The grey pipe takes the edit through ten bends.",
+   "The brass bridge carries the same edit straight through.",
+   "Four minutes leaves five hours and fifty-six minutes free."
+  ]
+ },
+ {
+  "n": 34,
+  "cat": 3,
+  "name": "多平台内容分发飞轮",
+  "en": "Multi-Channel Content Flywheel",
+  "dur": 20,
+  "lines": [
+   "一个选题，就像这颗火花。",
+   "它能变成五种不同的内容。",
+   "观众的反馈又回来了。",
+   "新想法，带动下一次旋转。",
+   "循环，就这样继续下去。"
+  ],
+  "english": [
+   "Multi-Channel Content Flywheel",
+   "One good question starts the first edition.",
+   "An essay can become a clip, a talk, a post and a letter.",
+   "Each reply gives the next edition a starting point.",
+   "By the fifth edition, the research has travelled further."
+  ]
+ },
+ {
+  "n": 35,
+  "cat": 3,
+  "name": "商业回报排行计分板",
+  "en": "ROI Tier & Ranking Scoreboard",
+  "dur": 20,
+  "lines": [
+   "五种业务，各有一根立柱。",
+   "给它们加上同样的负载。",
+   "看看谁还有上升空间。",
+   "柱子的高度开始变化。",
+   "最后，金色那根升得最高。"
+  ],
+  "english": [
+   "ROI Tier & Ranking Scoreboard",
+   "Each tower stands for a different way to earn the first $1,000.",
+   "Charge for the hours it takes to make and deliver the work.",
+   "A finished template can serve the next customer too.",
+   "Over ninety days, reuse gives templates the highest return."
+  ]
+ },
+ {
+  "n": 36,
+  "cat": 3,
+  "name": "付费订阅与开源成本对比",
+  "en": "SaaS vs. Open-Source Cost Breakdown",
+  "dur": 20,
+  "lines": [
+   "把两套方案放上天平。",
+   "左边是原来的账单。",
+   "换个计价方式，右边变轻了。",
+   "再把使用量放大。",
+   "差距，显示在了天平上。"
+  ],
+  "english": [
+   "SaaS vs. Open-Source Cost Breakdown",
+   "Both prices buy the same number of tokens.",
+   "The iron crate lands on the left pan.",
+   "The crystal wafer stands for fourteen cents.",
+   "At the same volume, the higher rate costs over a thousand times as much."
+  ]
+ },
+ {
+  "n": 37,
+  "cat": 3,
+  "name": "云端与本地私有算力对比",
+  "en": "Cloud vs. Local AI Architecture",
+  "dur": 20,
+  "lines": [
+   "你写下的提示词，去了哪里？",
+   "第一条路，从电脑出发。",
+   "数据沿着红线，送往云端。",
+   "另一条路，留在桌面上。",
+   "这回，计算在本机完成。"
+  ],
+  "english": [
+   "Cloud vs. Local AI Architecture",
+   "The silver cube runs the model beside you.",
+   "Follow the red cord from the desk to the cloud.",
+   "The remote service receives what you send.",
+   "The prompt and its reply stay inside the cube."
+  ]
+ },
+ {
+  "n": 38,
+  "cat": 3,
+  "name": "一人团队黄金工具栈蓝图",
+  "en": "Solo Creator Tech Stack Layers",
+  "dur": 20,
+  "lines": [
+   "一个人的工作室，怎么运转？",
+   "先把资料分门别类。",
+   "再把想法整理成文稿。",
+   "下一层，让文字变成动画。",
+   "最后，作品从这里发出。"
+  ],
+  "english": [
+   "Solo Creator Tech Stack Layers",
+   "One idea enters a four-layer studio.",
+   "Research gives the writer something to test.",
+   "The script sets the timing. Code draws the frames.",
+   "One master leaves in two formats."
+  ]
+ },
+ {
+  "n": 39,
+  "cat": 3,
+  "name": "三维芯片与硬件剖视",
+  "en": "3D Microchip & Silicon Cutaway",
+  "dur": 24,
+  "lines": [
+   "我们来拆开一台游戏机。",
+   "先把芯片的封装分开。",
+   "沿着铜线，一直向里走。",
+   "看，电流从这里通过。",
+   "再把零件装回机身。"
+  ],
+  "english": [
+   "Inside a game console.",
+   "Lift off the chip package.",
+   "Follow the copper traces.",
+   "A signal moves down the line.",
+   "The layers slide back together."
+  ]
+ },
+ {
+  "n": 40,
+  "cat": 4,
+  "name": "暗黑科技与商业纪实",
+  "en": "Dark Tech Empire Documentary",
+  "dur": 24,
+  "lines": [
+   "这段故事，从一枚芯片开始。",
+   "飞行模拟，需要画出整个世界。",
+   "复杂的画面，拆成了三角形。",
+   "光影和纹理逐渐变得细腻。",
+   "镜头转向今天的数据中心。"
+  ],
+  "english": [
+   "How did a chip built for games end up training AI?",
+   "Think of a flight simulator. Every turn changes thousands of pixels.",
+   "A graphics processor can work on many of those pixels at once.",
+   "Learning to recognize a pigeon takes millions of calculations. Many can run in parallel.",
+   "Now entire racks of graphics processors work together to train a single model."
+  ]
+ },
+ {
+  "n": 41,
+  "cat": 4,
+  "name": "新闻地形图与荧光批注",
+  "en": "Editorial Halftone & Relief Map",
+  "dur": 24,
+  "lines": [
+   "温哥华，为什么向上生长？",
+   "地图上，市中心三面临水。",
+   "沿着水岸，立起一排细高楼。",
+   "街道旁，却留着较低的裙楼。",
+   "镜头跨过太平洋，来到香港。"
+  ],
+  "english": [
+   "The coast",
+   "The peninsula",
+   "The waterfront",
+   "The street",
+   "The Pacific"
+  ]
+ },
+ {
+  "n": 42,
+  "cat": 4,
+  "name": "调查档案软木板",
+  "en": "Investigative Evidence Board",
+  "dur": 24,
+  "lines": [
+   "这面墙上，藏着一笔钱的去向。",
+   "一条红线，连起两份档案。",
+   "线索指向深夜的一次转账。",
+   "再看汇款单上的金额。",
+   "散落的证据，终于连成了一片。"
+  ],
+  "english": [
+   "Investigative Evidence Board",
+   "Three offshore firms shared one mailbox.",
+   "The auditor’s signature was missing.",
+   "At midnight, Atlas sent it all to one shell.",
+   "By dawn, Atlas had filed for bankruptcy."
+  ]
+ },
+ {
+  "n": 43,
+  "cat": 4,
+  "name": "双线同步逃脱复盘",
+  "en": "Split Timeline Heist",
+  "dur": 24,
+  "lines": [
+   "窗口出现了一个人影。",
+   "把时间倒回十秒。",
+   "窗边和街头，同时开始倒计时。",
+   "两条路线，在车顶交汇。",
+   "车开走了，窗口又空了。"
+  ],
+  "english": [
+   "The drop",
+   "Ten seconds earlier",
+   "Two views",
+   "The passenger",
+   "Gone"
+  ]
+ },
+ {
+  "n": 44,
+  "cat": 4,
+  "name": "博主兴衰与数据纪实",
+  "en": "Creator Rise & Fall Documentary",
+  "dur": 24,
+  "lines": [
+   "他曾经站在聚光灯下。",
+   "四年时间，观众越聚越多。",
+   "金色奖牌，记录着那一刻。",
+   "突然，数字开始往回走。",
+   "这条曲线，只用了三分钟就变了。"
+  ],
+  "english": [
+   "The downfall",
+   "Four years",
+   "The peak",
+   "The exodus",
+   "Three minutes"
+  ]
+ },
+ {
+  "n": 45,
+  "cat": 4,
+  "name": "航班雷达与黑匣子复盘",
+  "en": "Flight Radar & Black-Box Timeline",
+  "dur": 24,
+  "lines": [
+   "七二一航班，飞过云层。",
+   "雷达上，光点越来越远。",
+   "机组发出最后一段通话。",
+   "黑匣子里，还有一段记录。",
+   "它比雷达回波，多了三十六秒。"
+  ],
+  "english": [
+   "“Flight seven two one, we’ve lost you on radar.”",
+   "On the previous sweep, the jet was still turning.",
+   "Then the track froze.",
+   "The altitude trace flattens just as the crew says it will.",
+   "The recorders caught thirty-six seconds that radar missed."
+  ]
+ },
+ {
+  "n": 46,
+  "cat": 4,
+  "name": "三维案件空间还原",
+  "en": "3D Isometric Crime Scene",
+  "dur": 24,
+  "lines": [
+   "俯视这间金库，注意左边的门。",
+   "钢门缓缓打开。",
+   "一个人影跨过门槛。",
+   "他向亮着灯的桌子走去。",
+   "七秒过去，蓝图还原了这条路线。"
+  ],
+  "english": [
+   "One camera watched Room B.",
+   "The wheel turned. The door swung open.",
+   "A figure crossed the corridor.",
+   "The beam broke halfway through the walk.",
+   "From the first step to the last, exactly 210 frames."
+  ]
+ },
+ {
+  "n": 47,
+  "cat": 4,
+  "name": "三维庞氏金字塔崩塌",
+  "en": "3D Ponzi Liquidity Collapse",
+  "dur": 24,
+  "lines": [
+   "第一位投资者，收到的钱从哪来？",
+   "小绿人投入了一百美元。",
+   "这笔钱，沿着金字塔向上走。",
+   "当新投入停止，钱也断了。",
+   "整座金字塔，随之散开。"
+  ],
+  "english": [
+   "Double your money? Who pays for that?",
+   "Ben hands the promoter a hundred dollars.",
+   "Ada invested first. She gets that cash.",
+   "Now nobody new is paying in.",
+   "There’s no cash left to pay Ben."
+  ]
+ },
+ {
+  "n": 48,
+  "cat": 4,
+  "name": "冷灰线条与单点猩红视觉随笔",
+  "en": "Monochrome Ink & Crimson Essay",
+  "dur": 24,
+  "lines": [
+   "影子说，夜晚是你的。",
+   "再看一分钟，好吗？",
+   "标签上，写着免费。",
+   "他翻了个身，继续看。",
+   "天亮时，闹钟响了。"
+  ],
+  "english": [
+   "The offer",
+   "The exchange",
+   "The price",
+   "Face down",
+   "Morning"
+  ]
+ },
+ {
+  "n": 49,
+  "cat": 4,
+  "name": "电影级三维航空器纪实",
+  "en": "Cinematic 3D Aviation Cutaway",
+  "dur": 24,
+  "lines": [
+   "极光映在银色的机身上。",
+   "揭开外壳，看一排排座位。",
+   "两副机翼，长度并不相同。",
+   "航线从极地上空穿过。",
+   "飞机再次飞向夜空。"
+  ],
+  "english": [
+   "Imagine an airliner built to fly straight over the North Pole.",
+   "Aurora needs fourteen rows of seats. With that load, the first design falls short.",
+   "The designers keep the cabin and add eight metres to the wingspan.",
+   "Now the route from Alaska to Norway fits inside the range circle.",
+   "The same fourteen rows. One fewer stop."
+  ]
+ },
+ {
+  "n": 50,
+  "cat": 4,
+  "name": "纸艺卡通案件故事板",
+  "en": "Paper-Cut Heist Blueprint",
+  "dur": 24,
+  "lines": [
+   "一根断绳，留下了一个谜。",
+   "现场有三个人。",
+   "沿着红线，重走一遍。",
+   "两张照片，拍摄时间只差几分钟。",
+   "看，面具出现在他手里。"
+  ],
+  "english": [
+   "The broken cord",
+   "The company",
+   "Across the theatre",
+   "Three minutes",
+   "Behind the fox"
+  ]
+ },
+ {
+  "n": 51,
+  "cat": 4,
+  "name": "极简暗黑悬案档案",
+  "en": "Dark Minimalist Mystery Dossier",
+  "dur": 24,
+  "lines": [
+   "从一张黑白画像开始。",
+   "沿着地图，找到标红的建筑。",
+   "红色区域，贯穿了整栋楼。",
+   "只留下楼梯，逐层查看。",
+   "两份记录之间，隔了整整七十五分钟。"
+  ],
+  "english": [
+   "Martha Tabram",
+   "George Yard",
+   "The building",
+   "The landing",
+   "The inquest"
+  ]
+ },
+ {
+  "n": 52,
+  "cat": 4,
+  "name": "戏剧化三维历史战役",
+  "en": "Atmospheric 3D Historical Campaign",
+  "dur": 24,
+  "lines": [
+   "暴风雪中，号角响起。",
+   "统帅指向远方。",
+   "手绘海图上，航线绕过海岸。",
+   "岸边的旗帜，迎风展开。",
+   "船队扬帆，驶过海峡。"
+  ],
+  "english": [
+   "A horn sounds in the blizzard.",
+   "The commander points to the horizon.",
+   "A line winds around the coast.",
+   "Flags unfurl in the wind.",
+   "The fleet sails through the strait."
+  ]
+ },
+ {
+  "n": 53,
+  "cat": 4,
+  "name": "电影级暗夜三维悬疑场景",
+  "en": "Noir 3D Night Mystery Scene",
+  "dur": 24,
+  "lines": [
+   "月光下，直升机飞过山湖。",
+   "探照灯，扫向水面。",
+   "岸上的人突然抬起头。",
+   "另一道光，悬在她面前。",
+   "再看湖面，那道光去哪了？"
+  ],
+  "english": [
+   "Lake crossing",
+   "The sweep",
+   "From the bank",
+   "Contact",
+   "Afterimage"
+  ]
+ },
+ {
+  "n": 54,
+  "cat": 5,
+  "name": "三维全球网络与光缆",
+  "en": "3D Subsea & Orbital Network",
+  "dur": 24,
+  "lines": [
+   "一条消息，怎样跨过大西洋？",
+   "跟着光点，从北美出发。",
+   "在海底，剥开层层包裹的光缆。",
+   "抬头看，卫星也在传递信号。",
+   "远看地球，线路连成了一张网。"
+  ],
+  "english": [
+   "How does a message get from New York to London?",
+   "One route takes it across the ocean floor.",
+   "Inside the cable, glass fibers guide pulses of light.",
+   "Satellites can carry the same message by radio.",
+   "Both routes connect to networks on land."
+  ]
+ },
+ {
+  "n": 55,
+  "cat": 5,
+  "name": "三维地缘地图与航道",
+  "en": "3D Geopolitical Map & Globe",
+  "dur": 24,
+  "lines": [
+   "从地球仪上，找到这道海峡。",
+   "油轮沿着航道前进。",
+   "海岸线在这里向内收拢。",
+   "在图上，量出最窄处的距离。",
+   "一条条航线，继续向东延伸。"
+  ],
+  "english": [
+   "Follow a tanker out of the Persian Gulf.",
+   "At Hormuz, ships travel in two lanes.",
+   "Look at the gap between Iran and Oman.",
+   "At its narrowest, it’s just 21 miles.",
+   "If tankers stall here, Asia feels the impact."
+  ]
+ },
+ {
+  "n": 56,
+  "cat": 5,
+  "name": "极简商业与复利图解",
+  "en": "Editorial Finance & Compounding",
+  "dur": 24,
+  "lines": [
+   "这张图，演示复利怎样累积。",
+   "从画面里的两百美元开始。",
+   "上一期的利息，也参与下一次计算。",
+   "不再追加，观察四十年的变化。",
+   "这是按图中假设算出的结果。"
+  ],
+  "english": [
+   "The deposit",
+   "The split",
+   "Interest on interest",
+   "Four decades",
+   "The result"
+  ]
+ },
+ {
+  "n": 57,
+  "cat": 5,
+  "name": "宏观经济齿轮传动图",
+  "en": "Macroeconomic Gear Train",
+  "dur": 24,
+  "lines": [
+   "把信贷周期，画成一组齿轮。",
+   "第一枚齿轮，代表信贷扩张。",
+   "旁边的价格齿轮也开始转动。",
+   "画面切换到利率变化。",
+   "拉远看，齿轮彼此相连。"
+  ],
+  "english": [
+   "New loans can cost less.",
+   "As borrowing grows, spending can rise.",
+   "Demand can lift prices for goods and homes.",
+   "Central banks may act to curb inflation.",
+   "Costlier loans can slow spending over time."
+  ]
+ },
+ {
+  "n": 58,
+  "cat": 5,
+  "name": "双路径现金流图解",
+  "en": "Dual-Path Cashflow Diagram",
+  "dur": 24,
+  "lines": [
+   "同一份工资，有两条去路。",
+   "一条路，通向汽车还款。",
+   "另一条，展示持有股份的情形。",
+   "图中，分红又回到了循环里。",
+   "两边的现金流，方向不同。"
+  ],
+  "english": [
+   "What happens when two people take home the same pay?",
+   "One makes a car payment. The other buys shares.",
+   "Every month, another payment leaves the account.",
+   "If a dividend arrives, it can buy more shares.",
+   "Which way does the money flow?"
+  ]
+ },
+ {
+  "n": 59,
+  "cat": 5,
+  "name": "通胀缩水与百元购买力变迁",
+  "en": "Purchasing Power & Shrinkflation",
+  "dur": 24,
+  "lines": [
+   "同样一百美元，能买到多少东西？",
+   "先把商品放进购物车。",
+   "这一袋，称出来有五百克。",
+   "再看新包装，重量变了。",
+   "把两次购买力，画成一条曲线。"
+  ],
+  "english": [
+   "How much can a hundred dollars buy?",
+   "Fast-forward 31 years.",
+   "Now take a five-dollar bag of oats.",
+   "Each gram now costs 11.1% more.",
+   "Matching inflation would have preserved it."
+  ]
+ },
+ {
+  "n": 60,
+  "cat": 5,
+  "name": "聚光灯暗黑地缘故事地图",
+  "en": "Dark Topographic Spotlight Map",
+  "dur": 24,
+  "lines": [
+   "这个集装箱，正驶向夏威夷。",
+   "第一站，是檀香山。",
+   "起重机把箱子吊到另一艘船上。",
+   "小船接力，开往希洛。",
+   "一个箱子，走过了两段航程。"
+  ],
+  "english": [
+   "Landfall",
+   "Honolulu",
+   "The transfer",
+   "Interisland",
+   "Hilo"
+  ]
+ },
+ {
+  "n": 61,
+  "cat": 5,
+  "name": "商业版图扩张延时地图",
+  "en": "Market Conquest Map Timelapse",
+  "dur": 24,
+  "lines": [
+   "这是一家模拟的物流公司。",
+   "第一座货站，建在波特兰。",
+   "线路向东，接入芝加哥。",
+   "南方的城市也加入进来。",
+   "最后，六座枢纽连成一张网。"
+  ],
+  "english": [
+   "First depot",
+   "Across the Rockies",
+   "South to Texas",
+   "A second junction",
+   "Coast to coast"
+  ]
+ },
+ {
+  "n": 62,
+  "cat": 5,
+  "name": "立体战役推演地图",
+  "en": "Tactical Battle Maps",
+  "dur": 24,
+  "lines": [
+   "地图上的两列方阵，即将相遇。",
+   "中间的队伍，慢慢后退。",
+   "原本的直线，弯成了一道弧。",
+   "两种颜色，逐渐围成一圈。",
+   "这就是图上重现的坎尼会战。"
+  ],
+  "english": [
+   "Tactical Battle Maps",
+   "The battle lines",
+   "The yielding center",
+   "The wings turn",
+   "Double envelopment"
+  ]
+ },
+ {
+  "n": 63,
+  "cat": 5,
+  "name": "暗黑极简财富视觉随笔",
+  "en": "Dark Minimalist Wealth Essay",
+  "dur": 24,
+  "lines": [
+   "一枚金色棋子，向前挪了一步。",
+   "先看脚下，这小小的一格。",
+   "沙漏里的细沙，一点一点落下。",
+   "棋盘上，金币慢慢叠高。",
+   "一条曲线，在光里浮现。"
+  ],
+  "english": [
+   "QUIET DISCIPLINE",
+   "START SMALL",
+   "GIVE IT TIME",
+   "REINVEST THE GAIN",
+   "THE SILENT CURVE"
+  ]
+ },
+ {
+  "n": 64,
+  "cat": 5,
+  "name": "地铁线路年代生长图",
+  "en": "Metro Line Growth",
+  "dur": 24,
+  "lines": [
+   "一座城市，只有一小段轨道。",
+   "新线路跨过河，围成了环。",
+   "更多站点，在两岸出现。",
+   "列车可以开到更远的城区。",
+   "一百多年，织成了这张网。"
+  ],
+  "english": [
+   "The waterfront",
+   "Under the river",
+   "The second bank",
+   "Airport link",
+   "One network"
+  ]
+ },
+ {
+  "n": 65,
+  "cat": 5,
+  "name": "战术海空单位航迹推演",
+  "en": "Tactical Radar & Naval Unit Tracks",
+  "dur": 24,
+  "lines": [
+   "夜幕下，一幅海图展开。",
+   "白色弧线，划过海面。",
+   "机群从云层间出现。",
+   "航迹，在岛屿之间交错。",
+   "最后，镜头回到整片海域。"
+  ],
+  "english": [
+   "Task Force 62 enters the sound",
+   "Air wing clears Savo Island",
+   "The fleet turns northwest",
+   "Air wing banks east",
+   "Task Force 62 nears Savo"
+  ]
+ },
+ {
+  "n": 66,
+  "cat": 5,
+  "name": "编制装备卡组图解",
+  "en": "Military TO&E Cards",
+  "dur": 24,
+  "lines": [
+   "为什么要增加第三辆车？",
+   "图上有三支救护小队。",
+   "看，第三张卡片还空着。",
+   "现在，把一辆车放进去。",
+   "三支小队，终于各有一辆。"
+  ],
+  "english": [
+   "Military TO&E Cards",
+   "The third truck",
+   "Platoon roster",
+   "Charlie",
+   "Vehicle count"
+  ]
+ },
+ {
+  "n": 67,
+  "cat": 5,
+  "name": "要塞攻城剖面图解",
+  "en": "Siege Fortress Diagram",
+  "dur": 24,
+  "lines": [
+   "这场围城，延续了二十一年。",
+   "把地图转向克里特岛。",
+   "从剖面，看城墙的形状。",
+   "画面上，年份不断往前走。",
+   "时间，停在一六六九年。"
+  ],
+  "english": [
+   "21 years",
+   "Candia",
+   "Martinengo",
+   "The siege clock",
+   "1669"
+  ]
+ },
+ {
+  "n": 68,
+  "cat": 5,
+  "name": "海战船队航迹图",
+  "en": "Naval Convoy Chart",
+  "dur": 24,
+  "lines": [
+   "镜头掠过灰色的海面。",
+   "旧海图上，标出了船队航线。",
+   "夜里，一艘大船驶入画面。",
+   "突然，火光照亮了甲板。",
+   "浓烟升起，船队分散开来。"
+  ],
+  "english": [
+   "Naval Convoy Chart",
+   "HI-71",
+   "Southbound",
+   "Teia Maru",
+   "Dispersal"
+  ]
+ },
+ {
+  "n": 69,
+  "cat": 5,
+  "name": "版图逐年变形地图",
+  "en": "Year-by-Year Political Atlas",
+  "dur": 24,
+  "lines": [
+   "先看地图左侧的绿色区域。",
+   "随着年份变化，边界向外移动。",
+   "圆形窗口，放大了沿岸城市。",
+   "颜色逐渐延伸到更远的海岸。",
+   "最后，回到整幅地图。"
+  ],
+  "english": [
+   "636 CE   ·   The Battle of Yarmuk",
+   "651 CE   ·   The Sasanian Empire ends",
+   "661 CE   ·   Damascus becomes the Umayyad capital",
+   "670 CE   ·   Kairouan is founded",
+   "711 CE   ·   The crossing into Iberia"
+  ]
+ },
+ {
+  "n": 70,
+  "cat": 5,
+  "name": "帝国排行时间轴",
+  "en": "Empire Rank Timeline",
+  "dur": 24,
+  "lines": [
+   "沿着时间轴，看五幅历史地图。",
+   "黄色，标出蒙古帝国的版图。",
+   "接着，地图换成了绿色。",
+   "右边的排行，随着年代更新。",
+   "五幅版图，在这里完成比较。"
+  ],
+  "english": [
+   "Umayyad Caliphate   661–750",
+   "Mongol Empire   1206–1368",
+   "Qing dynasty   1636–1912",
+   "Russian Empire   1721–1917",
+   "British Empire   1583–1997"
+  ]
+ },
+ {
+  "n": 71,
+  "cat": 5,
+  "name": "边界微地理图解",
+  "en": "Border Microcartography",
+  "dur": 24,
+  "lines": [
+   "有三个国家，藏在别国境内。",
+   "第一个，南非境内的莱索托。",
+   "再到意大利，找到圣马力诺。",
+   "放大罗马，还能看见梵蒂冈。",
+   "地图比例一变，大小就更明显了。"
+  ],
+  "english": [
+   "3 Countries Hidden Inside Other Countries",
+   "Every road out of Lesotho leads into South Africa.",
+   "Italy surrounds San Marino on every side.",
+   "Vatican City sits entirely inside Rome.",
+   "Lesotho is nearly 500 times the size of San Marino."
+  ]
+ },
+ {
+  "n": 72,
+  "cat": 5,
+  "name": "地理冷知识图解",
+  "en": "Geography Puzzles",
+  "dur": 24,
+  "lines": [
+   "古代港口，怎么跑到了内陆？",
+   "跟着小船，驶入波斯湾。",
+   "两条河流，把泥沙带到海边。",
+   "泥沙沉积，陆地慢慢向外延伸。",
+   "再把两张海岸线地图放在一起。"
+  ],
+  "english": [
+   "How did a port end up so far inland?",
+   "through marshes to the city of Ur.",
+   "As the water slowed, the silt settled.",
+   "Layer by layer, the delta grew.",
+   "Ur stayed put."
+  ]
+ },
+ {
+  "n": 73,
+  "cat": 5,
+  "name": "国家动画编年史",
+  "en": "Nation Animated Chronicle",
+  "dur": 24,
+  "lines": [
+   "几只手，同时伸向桌上的地图。",
+   "波兰的版图，第一次缩小。",
+   "第二次，边界继续移动。",
+   "第三次，那片颜色消失了。",
+   "一九一八年，波兰重新出现。"
+  ],
+  "english": [
+   "Three powers eye the Polish–Lithuanian Commonwealth.",
+   "Prussia, Russia and Austria each take a share.",
+   "Prussia and Russia take more land.",
+   "The Commonwealth disappears from the map.",
+   "After 123 years, Poland regains independence."
+  ]
+ },
+ {
+  "n": 74,
+  "cat": 5,
+  "name": "粗线扁平历史人物与版图叙事",
+  "en": "Bold Flat History Character & Map",
+  "dur": 24,
+  "lines": [
+   "两位使者，拿来了一张地图。",
+   "远方的谈判，围绕一块土地展开。",
+   "这个价格，究竟值不值？",
+   "双方签下了购买协议。",
+   "地图上，阿拉斯加换了颜色。"
+  ],
+  "english": [
+   "An offer from Russia",
+   "A trading post in Alaska",
+   "What would it cost?",
+   "The agreed price",
+   "The transfer"
+  ]
+ },
+ {
+  "n": 75,
+  "cat": 5,
+  "name": "上古文明地图板",
+  "en": "Ancient Civilization Mapboard",
+  "dur": 24,
+  "lines": [
+   "这些戴着羽冠的人是谁？",
+   "沿着古老的航线，靠近海岸。",
+   "把地图放大到沿海平原。",
+   "几座古城，依次被标出。",
+   "陶罐上的花纹，也留下了线索。"
+  ],
+  "english": [
+   "Who Were the Philistines?",
+   "Around 1200 BCE, people sailed across the eastern Mediterranean.",
+   "Some settled on the southern coast of Canaan.",
+   "Ekron and Gath lay farther inland.",
+   "Local potters painted vessels in an Aegean style."
+  ]
+ },
+ {
+  "n": 76,
+  "cat": 5,
+  "name": "棋子议政平面图",
+  "en": "Senate Token Diagram",
+  "dur": 24,
+  "lines": [
+   "一次投票，决定粮船的去向。",
+   "三艘船，正停在码头。",
+   "十二票对十二票，打平了。",
+   "最后一票，落向了右边。",
+   "船只陆续离开了港口。"
+  ],
+  "english": [
+   "Three ships waited for grain.",
+   "Twelve senators voted for it.",
+   "That left Varro.",
+   "The sale passed by one vote.",
+   "All three ships sailed that afternoon."
+  ]
+ },
+ {
+  "n": 77,
+  "cat": 5,
+  "name": "舰队航迹作战图解",
+  "en": "Flotilla Track Diagram",
+  "dur": 24,
+  "lines": [
+   "同一天，两艘航母先后沉没。",
+   "先看图中的大凤号。",
+   "时间向前，画面转向翔鹤号。",
+   "再回到大凤号，火光扩散开来。",
+   "最先出事的那艘，最后沉没。"
+  ],
+  "english": [
+   "The first carrier hit was the last to sink.",
+   "Taiho stayed afloat after a single hit.",
+   "Four hits set Shokaku on fire.",
+   "An explosion tore through Taiho.",
+   "Japan lost both carriers in one day."
+  ]
+ },
+ {
+  "n": 78,
+  "cat": 5,
+  "name": "财经历史立体微缩场景与股市叙事",
+  "en": "Stylized Finance History Diorama",
+  "dur": 24,
+  "lines": [
+   "一九九二年，孟买。",
+   "交易大厅里，人声鼎沸。",
+   "夜深了，两个人在桌前签字。",
+   "镜头停在一张银行回执上。",
+   "到了董事会，问题指向了这张纸。"
+  ],
+  "english": [
+   "Bombay, 1992",
+   "The rally",
+   "After hours",
+   "The receipt",
+   "The board"
+  ]
+ },
+ {
+  "n": 79,
+  "cat": 5,
+  "name": "低饱和矢量经济图解",
+  "en": "Pastel Vector Economics",
+  "dur": 24,
+  "lines": [
+   "同一袋玉米片，为什么有两个价？",
+   "线上和店内，差了八十二美分。",
+   "沿着路线，走到收货门口。",
+   "最后一段配送，由卡车完成。",
+   "那枚硬币，代表两边的差价。"
+  ],
+  "english": [
+   "The listing",
+   "Side by side",
+   "The last mile",
+   "The difference",
+   "The markup"
+  ]
+ },
+ {
+  "n": 80,
+  "cat": 5,
+  "name": "三维地标高度排队对比",
+  "en": "3D Monument Scale Comparison",
+  "dur": 24,
+  "lines": [
+   "从一个普通人的身高开始。",
+   "顺着水面，望向一排巨像。",
+   "镜头升高，更多雕像出现在身旁。",
+   "国旗旁，依次标出了高度。",
+   "到这里，要抬头才能看到顶端。"
+  ],
+  "english": [
+   "Human scale",
+   "Across the plaza",
+   "The hundred-metre line",
+   "Above the clouds",
+   "Highest in the line"
+  ]
+ },
+ {
+  "n": 81,
+  "cat": 5,
+  "name": "古地图兵推与纹章动画",
+  "en": "Parchment Heraldry Battle Map",
+  "dur": 24,
+  "lines": [
+   "一条大河，横在两支队伍之间。",
+   "红色地图上，出现了两枚徽章。",
+   "沿着河岸，路线逐渐靠近。",
+   "地点和年代，一一浮现。",
+   "镜头最后，停在河流的转弯处。"
+  ],
+  "english": [
+   "The northern frontier",
+   "Caecina",
+   "The two standards",
+   "The Battle of the Drava",
+   "The river line"
+  ]
+ },
+ {
+  "n": 82,
+  "cat": 5,
+  "name": "动态战线与兵团推进地图",
+  "en": "Animated Frontline War Map",
+  "dur": 24,
+  "lines": [
+   "从一九四四年的欧洲地图开始。",
+   "镜头推近，来到奥尔沙。",
+   "沙盘上的色块，随日期移动。",
+   "明斯克，出现在画面中央。",
+   "回到全图，对比前后的边界。"
+  ],
+  "english": [
+   "Eastern Front",
+   "Vitebsk and Orsha",
+   "Berezina",
+   "Minsk",
+   "Toward Vilnius"
+  ]
+ },
+ {
+  "n": 83,
+  "cat": 5,
+  "name": "平面历史版图演变图",
+  "en": "Flat Atlas & Border Timelapse",
+  "dur": 24,
+  "lines": [
+   "一九八九年，德国还是两种颜色。",
+   "十一月，柏林墙开放了。",
+   "画面里的标记，逐渐聚到一起。",
+   "各方在谈判桌前达成协议。",
+   "一九九零年，地图上的分界线消失了。"
+  ],
+  "english": [
+   "The Monday Demonstrations",
+   "The Fall of the Berlin Wall",
+   "Monetary Union",
+   "The Two Plus Four Treaty",
+   "German Reunification"
+  ]
+ },
+ {
+  "n": 84,
+  "cat": 5,
+  "name": "Q版卡通趣味历史地图",
+  "en": "Comic Character & Map History",
+  "dur": 24,
+  "lines": [
+   "桌上，只剩最后一根胡萝卜。",
+   "两边的人，千里迢迢赶来。",
+   "谁也不愿先让一步。",
+   "等一下，旁边怎么有匹马？",
+   "它一口咬下去，争论结束了。"
+  ],
+  "english": [
+   "The last carrot",
+   "Mobilisation",
+   "The standoff",
+   "An intervention",
+   "The victor"
+  ]
+ },
+ {
+  "n": 85,
+  "cat": 6,
+  "name": "黑洞引力透镜",
+  "en": "Relativistic Black Hole",
+  "dur": 24,
+  "lines": [
+   "从你的视角，向黑洞靠近。",
+   "发亮的圆盘，绕着暗影旋转。",
+   "换个角度，远处的光又出现了。",
+   "那道亮弧，弯到了黑影上方。",
+   "再往前，视野又变了。"
+  ],
+  "english": [
+   "We fall toward a black hole.",
+   "A glowing disk circles the darkness.",
+   "Light from the far side comes into view.",
+   "Gravity bends it over the shadow.",
+   "The view changes as we fall."
+  ]
+ },
+ {
+  "n": 86,
+  "cat": 6,
+  "name": "液冷计算节点三维剖视",
+  "en": "3D Compute Node Cutaway",
+  "dur": 24,
+  "lines": [
+   "两个风扇下面，藏着什么？",
+   "顺着蓝色管线，找到冷板。",
+   "把散热组件一层层抬起。",
+   "镜头深入芯片和显存所在的位置。",
+   "最后，各层重新合在一起。"
+  ],
+  "english": [
+   "Why does a liquid-cooled node need fans?",
+   "The blowers cool the rest of the board with air.",
+   "Eight memory stacks feed two GPU dies.",
+   "Data crosses the silicon interposer.",
+   "Copper fins transfer that heat to the coolant."
+  ]
+ },
+ {
+  "n": 87,
+  "cat": 6,
+  "name": "高饱和扁平矢量科普",
+  "en": "Flat Vector Science Cosmos",
+  "dur": 24,
+  "lines": [
+   "一艘小船，把探险家带上大海。",
+   "他发现一束奇怪的光。",
+   "戴上头盔，潜入水下。",
+   "白光穿过晶体，分成了好几种颜色。",
+   "原来，彩虹就藏在这束光里。"
+  ],
+  "english": [
+   "Can a single crystal make a rainbow?",
+   "Let's send a beam of white light through it.",
+   "Light bends as it enters the crystal at an angle.",
+   "Violet bends more than red, so the colors spread apart.",
+   "All those colors were in the white light from the start."
+  ]
+ },
+ {
+  "n": 88,
+  "cat": 6,
+  "name": "三维医学解剖与细胞剖面",
+  "en": "Clinical Anatomy & Cellular Cutaways",
+  "dur": 24,
+  "lines": [
+   "在胃的下方，找到胰腺模型。",
+   "镜头沿着表面缓缓移动。",
+   "再放大，能看到围成一圈的细胞。",
+   "回到剖面，细管汇入较粗的导管。",
+   "跟着光点，看它们流向哪里。"
+  ],
+  "english": [
+   "Behind the stomach",
+   "Pancreatic tissue",
+   "Inside an acinus",
+   "Duodenum",
+   "The full route"
+  ]
+ },
+ {
+  "n": 89,
+  "cat": 6,
+  "name": "三维城市尺度对比",
+  "en": "3D City-Scale Size Comparison",
+  "dur": 24,
+  "lines": [
+   "十亿美元，能堆出多高？",
+   "假设一个方块代表一百万。",
+   "一百块，已经能叠起一面墙。",
+   "继续往上加，一层又一层。",
+   "一千块，成了眼前这座高楼。"
+  ],
+  "english": [
+   "$1 BILLION",
+   "$1 MILLION",
+   "$10 MILLION",
+   "$1 BILLION",
+   "$1 BILLION"
+  ]
+ },
+ {
+  "n": 90,
+  "cat": 6,
+  "name": "神经通路医学图解",
+  "en": "Neural Pathway Medical Diagram",
+  "dur": 24,
+  "lines": [
+   "这里是两个神经元之间的空隙。",
+   "亮点从上方释放出来。",
+   "其中一部分，又回到了上方。",
+   "看右边，曲线突然升高。",
+   "两条示意曲线，上升的节奏不同。"
+  ],
+  "english": [
+   "Dopamine carries signals between nerve cells.",
+   "A vesicle fuses with the membrane and releases dopamine.",
+   "Dopamine binds to receptors on the receiving cell.",
+   "In this model, a reward produces a brief spike and a dip.",
+   "The effort curve rises more slowly and stays above baseline longer."
+  ]
+ },
+ {
+  "n": 91,
+  "cat": 6,
+  "name": "极简矢量视觉科普",
+  "en": "Clean Vector Explainer",
+  "dur": 24,
+  "lines": [
+   "清晨，闹钟把小人叫醒。",
+   "他系好围巾，迈出了第一步。",
+   "太阳升起，他抵达了终点。",
+   "把这三个动作，连成一个循环。",
+   "几周后，他又在同一时间出发。"
+  ],
+  "english": [
+   "DAY ONE",
+   "THE CUE",
+   "THE ACTION",
+   "THE HABIT LOOP",
+   "WEEKS LATER"
+  ]
+ },
+ {
+  "n": 92,
+  "cat": 6,
+  "name": "赛车事故三维复盘",
+  "en": "Motorsport Crash Replay",
+  "dur": 24,
+  "lines": [
+   "四号弯，两辆赛车并排驶入。",
+   "红车紧跟在蓝车身后。",
+   "两车之间的距离，越来越小。",
+   "定格这一帧，车轮发生了接触。",
+   "红车冲进了碎石缓冲区。"
+  ],
+  "english": [
+   "Turn 4 apex",
+   "Slipstream",
+   "Inside line",
+   "Wheel contact",
+   "Runoff"
+  ]
+ },
+ {
+  "n": 93,
+  "cat": 6,
+  "name": "古迹建筑三维漫游",
+  "en": "Heritage Architecture Walk",
+  "dur": 24,
+  "lines": [
+   "从屋顶上方，俯瞰罗马广场。",
+   "沿着石柱，走进长廊。",
+   "抬头看，拱顶一层层展开。",
+   "屋顶的木梁，依次搭起。",
+   "回到广场，建筑已经成形。"
+  ],
+  "english": [
+   "The forum",
+   "The colonnade",
+   "The vault",
+   "The roof",
+   "The temple"
+  ]
+ },
+ {
+  "n": 94,
+  "cat": 6,
+  "name": "三维医疗器官与药理剖视",
+  "en": "Clinical 3D Tissue Cutaway",
+  "dur": 24,
+  "lines": [
+   "这是一幅鼻腔的侧面模型。",
+   "镜头转向一瓶喷雾。",
+   "画面放大了瓶口。",
+   "跟着小小的雾滴，进入模型内部。",
+   "最后，停在黏膜表面。"
+  ],
+  "english": [
+   "Nasal cavity",
+   "Metered spray",
+   "Nasal passage",
+   "Inside the nose",
+   "Mucosal lining"
+  ]
+ },
+ {
+  "n": 95,
+  "cat": 6,
+  "name": "古典神庙纯三维重建漫游",
+  "en": "3D Classical Temple Reconstruction",
+  "dur": 24,
+  "lines": [
+   "镜头越过白色大理石屋顶。",
+   "正面的山墙，恢复了彩色。",
+   "穿过暗处，前面透进一道光。",
+   "回到室外，柱廊围绕整座神庙。",
+   "拉高镜头，俯瞰雅典卫城。"
+  ],
+  "english": [
+   "Parthenon",
+   "East pediment",
+   "Through the hall",
+   "Propylaea",
+   "Kerameikos"
+  ]
+ },
+ {
+  "n": 96,
+  "cat": 6,
+  "name": "深空行星渲染与航天科普",
+  "en": "Deep Space Planetary Flyby",
+  "dur": 24,
+  "lines": [
+   "旅行者一号，掠过木星的云带。",
+   "土星环，在身后缓缓展开。",
+   "巨大的天线，朝向远方。",
+   "探测器继续飞往星际空间。",
+   "最后，只剩下它的名字。"
+  ],
+  "english": [
+   "Jupiter",
+   "Saturn",
+   "High-gain antenna",
+   "The return signal",
+   "Interstellar space"
+  ]
+ },
+ {
+  "n": 97,
+  "cat": 6,
+  "name": "微距三维细胞与分子生命世界",
+  "en": "Bioluminescent Microscopic 3D Biology",
+  "dur": 24,
+  "lines": [
+   "沿着细小的血管，靠近一颗细胞。",
+   "透过外膜，里面有许多结构。",
+   "镜头继续向更小的尺度推进。",
+   "膜的表面，排列着一组分子马达。",
+   "看，蓝色的部分转动起来了。"
+  ],
+  "english": [
+   "Capillary bed",
+   "Cell surface",
+   "Mitochondrion",
+   "Inner membrane",
+   "ATP synthase"
+  ]
+ },
+ {
+  "n": 98,
+  "cat": 6,
+  "name": "三维车辆动力学与碰撞仿真演练",
+  "en": "3D Vehicle Trajectory & Impact Physics",
+  "dur": 24,
+  "lines": [
+   "黄色跑车，驶上了公路。",
+   "旁边的警车逐渐追上来。",
+   "进入隧道后，车身擦过护栏。",
+   "从上方慢放，车头开始转向。",
+   "火花散去，跑车转了过来。"
+  ],
+  "english": [
+   "Outside lane",
+   "Pursuit",
+   "Tunnel",
+   "Deflection",
+   "Ground level"
+  ]
+ },
+ {
+  "n": 99,
+  "cat": 6,
+  "name": "进化智能体斑点模拟",
+  "en": "Evolutionary Blob Agents",
+  "dur": 24,
+  "lines": [
+   "两个小家伙，遇到了一份午餐。",
+   "争抢，会消耗它们的能量。",
+   "下一次，它们换了个做法。",
+   "从上方看，群体的颜色正在改变。",
+   "几十代过去，合作逐渐出现。"
+  ],
+  "english": [
+   "Why would anyone share?",
+   "Two hawks lose energy.",
+   "More energy, more offspring.",
+   "Doves take the lead.",
+   "Two in three are doves."
+  ]
+ },
+ {
+  "n": 100,
+  "cat": 6,
+  "name": "电影感三维建筑与工程科普",
+  "en": "Stylized 3D Civil Engineering",
+  "dur": 24,
+  "lines": [
+   "货船前面，是一座低桥。",
+   "塔顶的大轮子，开始旋转。",
+   "配重下沉，红色桥面缓缓升高。",
+   "现在，船可以从下面通过。",
+   "等船离开，桥面又落了下来。"
+  ],
+  "english": [
+   "Low bridge",
+   "Lift cables",
+   "Counterweight",
+   "Clear passage",
+   "Road reopens"
+  ]
+ },
+ {
+  "n": 101,
+  "cat": 6,
+  "name": "高精密三维电机与物理拆解",
+  "en": "3D Electromechanical Cutaway",
+  "dur": 24,
+  "lines": [
+   "风扇的轴，为什么会转？",
+   "先把转子和定子分开。",
+   "看，几组线圈依次亮起。",
+   "绿色箭头，标出了旋转方向。",
+   "装回扇叶，气流向外吹去。"
+  ],
+  "english": [
+   "Outer rotor",
+   "Inside the motor",
+   "Phase currents",
+   "Rotating magnetic field",
+   "Driving the fan"
+  ]
+ },
+ {
+  "n": 102,
+  "cat": 6,
+  "name": "航天与星际尺度三维演进",
+  "en": "3D Aerospace & Cosmic Scale",
+  "dur": 24,
+  "lines": [
+   "一架银色飞机，飞过云海。",
+   "阳光从机翼上掠过。",
+   "镜头拉远，太阳边缘腾起一道弧。",
+   "星系渐渐缩成一团微光。",
+   "视野扩大到整个可观测宇宙。"
+  ],
+  "english": [
+   "Above the clouds",
+   "Into the light",
+   "Solar prominence",
+   "Beyond the galaxy",
+   "The observable universe"
+  ]
+ },
+ {
+  "n": 103,
+  "cat": 6,
+  "name": "药理作用机制白板",
+  "en": "Pharmacology MOA Whiteboard",
+  "dur": 24,
+  "lines": [
+   "白板上，先画出胃的轮廓。",
+   "镜头靠近，圈出一个细胞。",
+   "右边的符号，标出了受体的位置。",
+   "另一块拼图，出现在同一位置。",
+   "最后，回到整幅示意图。"
+  ],
+  "english": [
+   "Pharmacology MOA Whiteboard",
+   "Famotidine",
+   "Histamine",
+   "H₂ blockade",
+   "Acid output"
+  ]
+ },
+ {
+  "n": 104,
+  "cat": 6,
+  "name": "三维机械剖视拆解",
+  "en": "3D Engineering Cutaway",
+  "dur": 24,
+  "lines": [
+   "推土机的铲刀，是怎么抬起来的？",
+   "把液压缸拆开，找到活塞。",
+   "蓝色区域扩大，活塞杆收回。",
+   "换一边进油，杆子又伸了出去。",
+   "装回车上，看看铲刀的动作。"
+  ],
+  "english": [
+   "What lifts a bulldozer’s blade?",
+   "Two hydraulic cylinders pull it up.",
+   "Inside each barrel, a piston slides with the rod.",
+   "Pressure on the other side pushes the rod out.",
+   "When both rods pull together, the blade swings up."
+  ]
+ },
+ {
+  "n": 105,
+  "cat": 6,
+  "name": "工程受力图解",
+  "en": "Engineering Force Diagram",
+  "dur": 24,
+  "lines": [
+   "水流，穿过一段弯曲的管道。",
+   "到了窄处，光点跑得更快。",
+   "箭头显示两边的压力。",
+   "这一次，把出口抬高。",
+   "图中，速度、高度和压力一起变化。"
+  ],
+  "english": [
+   "What happens to pressure along this streamline?",
+   "Halving the area doubles the speed.",
+   "The pressure falls by six kilopascals.",
+   "Now raise the outlet by one metre.",
+   "With no losses, the pressure drops by 15.81 kPa."
+  ]
+ },
+ {
+  "n": 106,
+  "cat": 6,
+  "name": "市政基础设施爆炸分解动画",
+  "en": "Civic Infrastructure Exploded",
+  "dur": 24,
+  "lines": [
+   "一条消息，怎样穿越大洋？",
+   "先看城市下面的线路。",
+   "海缆里面，是一束细细的玻璃纤维。",
+   "沿着海床，光信号抵达对岸。",
+   "再经过当地网络，进入另一座城市。"
+  ],
+  "english": [
+   "How does a video cross an ocean?",
+   "A buried line takes it to the coast.",
+   "Glass fibers carry the light.",
+   "all the way across the Atlantic.",
+   "delivers the video to your screen."
+  ]
+ },
+ {
+  "n": 107,
+  "cat": 6,
+  "name": "建筑结构受力简图课堂",
+  "en": "Structural Load Sketches",
+  "dur": 24,
+  "lines": [
+   "土坡旁边，有一面挡土墙。",
+   "红色箭头，表示侧向压力。",
+   "从侧面看，墙体开始滑动。",
+   "另一幅图里，墙体发生倾斜。",
+   "转动模型，再看底板上方的土层。"
+  ],
+  "english": [
+   "What keeps a retaining wall upright?",
+   "Soil pushes harder as depth increases.",
+   "Shear and bending moment peak at the base.",
+   "The wall can also tip about its toe.",
+   "Soil on the heel helps hold the wall down."
+  ]
+ },
+ {
+  "n": 108,
+  "cat": 6,
+  "name": "工业流程剖视动画",
+  "en": "Industrial Flow Cutaway",
+  "dur": 24,
+  "lines": [
+   "这座银色高塔里，发生了什么？",
+   "沿着左边的管道，进入塔内。",
+   "一层层塔盘，出现在剖面里。",
+   "不同高度，连着不同的出口。",
+   "拉远看，几股液体沿管道流出。"
+  ],
+  "english": [
+   "How does one tower separate crude oil?",
+   "Heated crude enters as a mix of liquid and vapor.",
+   "Vapor bubbles through holes in each tray.",
+   "A side pipe draws off some of the liquid.",
+   "Lighter fractions collect higher in the tower."
+  ]
+ },
+ {
+  "n": 109,
+  "cat": 6,
+  "name": "航海工程矢量剖视图解",
+  "en": "Nautical Engineering Cutaways",
+  "dur": 24,
+  "lines": [
+   "这艘船，为什么有三个船体？",
+   "从上方看，两侧的船体很细长。",
+   "切到正面，船开始倾斜。",
+   "同样的外力下，比较两种船型。",
+   "细长的船体，向两边展开。"
+  ],
+  "english": [
+   "Two short floats flank a long, narrow hull.",
+   "The main hull carries most of the load.",
+   "As the float sinks, buoyancy increases.",
+   "The same push has more leverage farther out.",
+   "That push helps bring the ship upright."
+  ]
+ },
+ {
+  "n": 110,
+  "cat": 6,
+  "name": "三维解剖环绕教程",
+  "en": "3D Anatomy Orbit Tutorial",
+  "dur": 24,
+  "lines": [
+   "绕着肩关节，观察这组肌肉。",
+   "第一块，位于肩胛骨的上方。",
+   "转到背面，另一条肌肉亮了起来。",
+   "再绕到前面，看金色区域的走向。",
+   "四块肌肉，围绕同一个关节。"
+  ],
+  "english": [
+   "Supraspinatus helps lift the arm.",
+   "Infraspinatus turns the arm outward.",
+   "Teres minor assists that outward turn.",
+   "Subscapularis turns the arm inward.",
+   "Together they steady the shoulder joint."
+  ]
+ },
+ {
+  "n": 111,
+  "cat": 6,
+  "name": "清晰解剖结构与生理过程演示",
+  "en": "Clean Clinical Anatomy & Bloodflow",
+  "dur": 24,
+  "lines": [
+   "从血管横截面，看红细胞。",
+   "试管里，血液分成了几层。",
+   "接下来，把目光移到小腿。",
+   "一条蓝色的静脉，沿着腿向上延伸。",
+   "放大血管，看看里面的瓣膜。"
+  ],
+  "english": [
+   "Clean Clinical Anatomy & Bloodflow",
+   "Red blood cell",
+   "Contents of Blood",
+   "Saphenous vein",
+   "Venous valve"
+  ]
+ },
+ {
+  "n": 112,
+  "cat": 6,
+  "name": "临床手术／分娩流程 3D",
+  "en": "Clinical Procedures & Childbirth in 3D",
+  "dur": 24,
+  "lines": [
+   "画面用模型，展示剖宫产的过程。",
+   "镜头转向宝宝所在的位置。",
+   "宝宝慢慢离开了子宫。",
+   "画面标出了脐带。",
+   "最后，模型演示了切口的闭合。"
+  ],
+  "english": [
+   "The surgeon opens the abdomen and then the uterus.",
+   "The baby’s head comes through the opening.",
+   "The team supports the baby as they lift the body out.",
+   "The team clamps the umbilical cord before cutting it.",
+   "After the placenta is out, the surgeon closes the incisions."
+  ]
+ },
+ {
+  "n": 113,
+  "cat": 6,
+  "name": "氛围宇宙漫游片",
+  "en": "Ambient Cosmos Odyssey",
+  "dur": 24,
+  "lines": [
+   "从一颗发光的球体，进入星空。",
+   "看，星系的旋臂正在转动。",
+   "从侧面掠过，中心格外明亮。",
+   "再拉远，星系像丝线一样相连。",
+   "回过头，看看可观测宇宙的边界。"
+  ],
+  "english": [
+   "Beyond the Observable Universe",
+   "Spiral arm",
+   "Galaxy cluster",
+   "Cosmic void",
+   "The observable universe"
+  ]
+ },
+ {
+  "n": 114,
+  "cat": 6,
+  "name": "科幻舰体系统剖视",
+  "en": "Speculative Ship Systems",
+  "dur": 24,
+  "lines": [
+   "这艘飞船，有两组推进器。",
+   "拆开外壳，里面共用一个核心。",
+   "巡航时，两组线圈交替亮起。",
+   "加速时，两边一起发光。",
+   "现在，飞船向前冲了出去。"
+  ],
+  "english": [
+   "Can the Kestrel’s Q-drive really double its thrust?",
+   "Under the armor, one core feeds two separate coils.",
+   "In cruise, the coils take turns firing.",
+   "Switch to boost and both fire together. That doubles the thrust.",
+   "The catch? The same charge lasts half as long."
+  ]
+ },
+ {
+  "n": 115,
+  "cat": 6,
+  "name": "影视舰船美学转台拆解",
+  "en": "Cinematic Ship Turntable",
+  "dur": 24,
+  "lines": [
+   "飞船为什么长着这么长的腿？",
+   "从船腹下方，看看起落架。",
+   "旁边的小人，标出了离地高度。",
+   "货箱可以直接放到船身下面。",
+   "看，整批货物都装进去了。"
+  ],
+  "english": [
+   "Meet the Magpie.",
+   "See that latch under the belly?",
+   "The legs give it three metres of clearance.",
+   "Slide the pod between the feet.",
+   "and takes the whole box with it."
+  ]
+ },
+ {
+  "n": 116,
+  "cat": 6,
+  "name": "纯黑摄影棚级 3D 尺度排队对比",
+  "en": "Dark Studio 3D Scale Arena",
+  "dur": 24,
+  "lines": [
+   "如果把这些天体排成一列呢？",
+   "先从几颗较小的卫星看起。",
+   "镜头向右，直径逐渐增大。",
+   "熟悉的月球，出现在队伍中间。",
+   "继续向右，还有更大的卫星。"
+  ],
+  "english": [
+   "Hyperion to Ceres",
+   "Ceres to Rhea",
+   "Rhea to Pluto",
+   "Pluto to Io",
+   "Io to Ganymede"
+  ]
+ },
+ {
+  "n": 117,
+  "cat": 6,
+  "name": "科学级天体与轨道三维仿真",
+  "en": "Scientific Orbital & Space Simulation",
+  "dur": 24,
+  "lines": [
+   "太空中的望远镜，朝向远方。",
+   "把光走过的路线画出来。",
+   "黑暗中，出现了一圈亮光。",
+   "靠近黑洞，光的路径明显弯曲。",
+   "远侧的圆盘，也映入了视野。"
+  ],
+  "english": [
+   "Orbital observatory",
+   "Stellar outflow",
+   "Accretion disk",
+   "The far side",
+   "Gravitational lensing"
+  ]
+ },
+ {
+  "n": 118,
+  "cat": 7,
+  "name": "三维多米诺复利连锁",
+  "en": "Exponential Domino Chain",
+  "dur": 24,
+  "lines": [
+   "小小的钢球，碰倒第一块骨牌。",
+   "下一块，总比前一块高。",
+   "连锁反应，沿着草地向前传递。",
+   "从空中看，骨牌已经超过树梢。",
+   "最后一块，几乎和楼房一样高。"
+  ],
+  "english": [
+   "A steel ball tips the first domino.",
+   "Each piece is taller than the last.",
+   "The chain travels across the lawn.",
+   "The dominoes rise above the trees.",
+   "The last one towers over the street."
+  ]
+ },
+ {
+  "n": 119,
+  "cat": 7,
+  "name": "极简效率与杠杆图解",
+  "en": "Minimalist Productivity & Lever Diagram",
+  "dur": 24,
+  "lines": [
+   "做得少，怎么反而得到更多？",
+   "饼图里，两块颜色大小不同。",
+   "这里有四块砝码，和一颗小球。",
+   "小球离支点越远，杠杆就越倾斜。",
+   "哪些任务，能带来更大的变化？"
+  ],
+  "english": [
+   "How can you do more by doing less?",
+   "can drive eighty percent of your results.",
+   "Put four weights on the short arm.",
+   "Roll one ball down the long arm.",
+   "Which task makes the biggest difference?"
+  ]
+ },
+ {
+  "n": 120,
+  "cat": 7,
+  "name": "桌面交互火柴人动画",
+  "en": "Desktop Stickman Animation",
+  "dur": 24,
+  "lines": [
+   "火柴人刚站起来，光标就追了过来。",
+   "它跳上工具栏，抓住了蓝色选框。",
+   "一个飞跃，跨过了窗口之间的空隙。",
+   "这次，它反手框住了光标！",
+   "光标停下来，两个对手终于和好了。"
+  ],
+  "english": [
+   "A cursor chases a tiny runner.",
+   "He grabs the selection box.",
+   "He leaps across the gap.",
+   "This time he catches the cursor.",
+   "The two rivals make peace."
+  ]
+ },
+ {
+  "n": 121,
+  "cat": 7,
+  "name": "极简思维哲理动画",
+  "en": "Minimal Ink Mindset Essays",
+  "dur": 24,
+  "lines": [
+   "刚读到这里，手机响了一声。",
+   "等一下，刚才读到哪儿了？",
+   "他把红色的提醒关掉了。",
+   "迷宫里，少了一条岔路。",
+   "这一次，他能一页接一页地读了。"
+  ],
+  "english": [
+   "JUST ONE PING.",
+   "Wait… Where was I?",
+   "One ping tips the scales.",
+   "One less detour.",
+   "One page. Then another."
+  ]
+ },
+ {
+  "n": 122,
+  "cat": 7,
+  "name": "火柴人一问一答史",
+  "en": "Stick-Figure History Q&A",
+  "dur": 24,
+  "lines": [
+   "法国，为什么卖掉路易斯安那？",
+   "美国起初想买的，只是一个港口。",
+   "大西洋另一边，战事临近。",
+   "法国把整片领地，摆上谈判桌。",
+   "一八零三年，双方完成了交易。"
+  ],
+  "english": [
+   "The question",
+   "One port",
+   "The Caribbean",
+   "The offer",
+   "The price"
+  ]
+ },
+ {
+  "n": 123,
+  "cat": 7,
+  "name": "深色网格手绘历史插画",
+  "en": "Hand-Drawn Chalkboard History",
+  "dur": 24,
+  "lines": [
+   "这枚小小的印章，你能读懂吗？",
+   "几千年前，它在人们手中传递。",
+   "按进黏土里，就留下了一幅图。",
+   "动物认得出来，旁边的符号呢？",
+   "这些符号，至今还是一道谜题。"
+  ],
+  "english": [
+   "The challenge",
+   "The volunteers",
+   "The impression",
+   "The easy part",
+   "The inscription"
+  ]
+ },
+ {
+  "n": 124,
+  "cat": 7,
+  "name": "学科全景知识导图",
+  "en": "Subject Map & Knowledge Poster",
+  "dur": 24,
+  "lines": [
+   "打开这张手绘物理地图。",
+   "从一颗落下的苹果，说起经典力学。",
+   "转到蓝色区域，时空弯曲了。",
+   "再往右，进入微小的量子世界。",
+   "拉远看，三块区域连在了一起。"
+  ],
+  "english": [
+   "The map",
+   "Classical physics",
+   "Relativity",
+   "Quantum physics",
+   "The whole field"
+  ]
+ },
+ {
+  "n": 125,
+  "cat": 7,
+  "name": "极简黑白火柴人逻辑图解",
+  "en": "Monochrome Stick-Figure Logic",
+  "dur": 24,
+  "lines": [
+   "一条海盗船上，有三位候选人。",
+   "九个海盗，每人只有一票。",
+   "结果出来了，四票、三票和两票。",
+   "有五个人，投给了别的候选人。",
+   "最后，四票的那位戴上了船长帽。"
+  ],
+  "english": [
+   "The vacancy",
+   "Nine pirates",
+   "The count",
+   "The objection",
+   "The captain"
+  ]
+ },
+ {
+  "n": 126,
+  "cat": 7,
+  "name": "复古纸面拼贴哲理动画",
+  "en": "Vintage Paper-Collage Essay",
+  "dur": 24,
+  "lines": [
+   "六张剪影，哪一个会让你停下来？",
+   "两个人坐在沙发上，谁也没说话。",
+   "记忆像一张唱片，被翻了出来。",
+   "唱针落下，熟悉的旋律又回来了。",
+   "他靠过去，轻轻说了一句，想你了。"
+  ],
+  "english": [
+   "Why them?",
+   "Silence",
+   "A familiar feeling",
+   "On the shelf",
+   "A different ending"
+  ]
+ },
+ {
+  "n": 127,
+  "cat": 8,
+  "name": "流光干涉场品牌视觉",
+  "en": "Iridescent Wavefield",
+  "dur": 20,
+  "lines": [
+   "许多光点，散落在黑色表面。",
+   "第一次振动，从中心传开。",
+   "光点随着波纹向外移动。",
+   "凌乱的亮点，渐渐排成圆环。",
+   "余波散去，圆环留了下来。"
+  ],
+  "english": [
+   "Iridescent Wavefield",
+   "Six hundred silver beads lie scattered across the steel.",
+   "As the plate vibrates, the beads hop across its face.",
+   "The beads gather along circles where the plate barely moves.",
+   "Cut the sound and the rings remain on the steel."
+  ]
+ },
+ {
+  "n": 128,
+  "cat": 8,
+  "name": "瑞士国际主义网格排印",
+  "en": "Swiss Grid Typography",
+  "dur": 20,
+  "lines": [
+   "先在纸上，铺开一张网格。",
+   "把直线弯成一组圆弧。",
+   "色块与文字，向相反方向移动。",
+   "轴线倾斜，画面重新排列。",
+   "最后，直角和曲线停在了一起。"
+  ],
+  "english": [
+   "Six columns set the measure.",
+   "An arc can share a straight baseline.",
+   "Wider intervals slow the eye.",
+   "One diagonal moves the centre of gravity.",
+   "Two opposing weights come to rest."
+  ]
+ },
+ {
+  "n": 129,
+  "cat": 8,
+  "name": "高反差工业故障界面",
+  "en": "Industrial Glitch HUD",
+  "dur": 20,
+  "lines": [
+   "一叠黑色薄片，悬在暗处。",
+   "红光沿着边缘亮起。",
+   "中间的几层，突然错开。",
+   "一道细线，穿过断开的缝隙。",
+   "薄片重新对齐，红光收拢。"
+  ],
+  "english": [
+   "Industrial Glitch HUD",
+   "A hairline seam catches the light on the face of the stone.",
+   "Each section slips sideways a little farther than the last.",
+   "Crimson light spills through six open cuts.",
+   "The sections settle around the last sliver of light."
+  ]
+ },
+ {
+  "n": 130,
+  "cat": 8,
+  "name": "液态毛玻璃与衬线宣言",
+  "en": "Liquid Glass & Serif Manifesto",
+  "dur": 20,
+  "lines": [
+   "红球和蓝球，悬在支架两边。",
+   "一片透镜，缓缓转了过来。",
+   "镜片里，红球的轮廓放大了。",
+   "再转一点，两种颜色又分开。",
+   "镜头退回，装置完整地出现。"
+  ],
+  "english": [
+   "Two spheres hang in balance.",
+   "A lens rotates into view.",
+   "The red sphere grows larger.",
+   "The colors drift apart.",
+   "The camera pulls back."
+  ]
+ },
+ {
+  "n": 131,
+  "cat": 8,
+  "name": "绘本插画与纸艺动画",
+  "en": "Storybook Paper-Cut Animation",
+  "dur": 24,
+  "lines": [
+   "小男孩，向蒲公英吹了口气。",
+   "一阵风，撑开了小旅客的降落伞。",
+   "它提着行李，越过了屋顶。",
+   "一只燕子，陪它飞过云层。",
+   "最后，它降落在一朵小花旁边。"
+  ],
+  "english": [
+   "A boy blows on a dandelion.",
+   "The wind opens a tiny parachute.",
+   "Our traveler floats above the roofs.",
+   "A swallow joins the flight.",
+   "A gentle landing beside a flower."
+  ]
+ },
+ {
+  "n": 132,
+  "cat": 8,
+  "name": "赛场定格战术图解",
+  "en": "3D Sports Tactical Telestrator",
+  "dur": 24,
+  "lines": [
+   "换一个位置，空当就出现了。",
+   "七号向边路移动，带走盯防球员。",
+   "中间的传球路线，打开了。",
+   "暂停，看九号跑到了哪里。",
+   "回放全程，关键在那次无球跑动。"
+  ],
+  "english": [
+   "Can a winger create a goal without touching the ball?",
+   "Seven stays wide. Five blocks the pass inside.",
+   "Watch what happens if five follows the winger.",
+   "The keeper steps out. Nine picks the far corner.",
+   "Seven made the goal without a touch."
+  ]
+ },
+ {
+  "n": 133,
+  "cat": 1,
+  "name": "轨道中继站模型展示",
+  "en": "Orbital Relay Showcase",
+  "dur": 16,
+  "lines": [
+   "一座中继站，悬在展台上方。",
+   "转动模型，看看侧面。",
+   "外圈仍然在旋转。",
+   "文字留在左边，模型在右边。",
+   "最后，镜头回到正面。"
+  ],
+  "english": [
+   "An orbital relay floats above the platform.",
+   "The camera sweeps around to the side.",
+   "The outer ring spins.",
+   "The labels sit beside the model.",
+   "We return to the front."
+  ]
+ }
+]

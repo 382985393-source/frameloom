@@ -1,0 +1,118 @@
+'use strict'
+const {verify}=require('./env.cjs')
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path')
+const output=path.resolve('.work/qa','editor-'+Date.now())
+fs.mkdirSync(output,{recursive:true})
+console.log(output)
+const checks=[]
+function ok(key,v){assert.ok(v,key);checks.push(key)}
+function testSound(){
+ const b=Buffer.alloc(44+2*24000)
+ b.write('RIFF');b.writeUInt32LE(b.length-8,4);b.write('WAVEfmt ',8);b.writeUInt32LE(16,16);b.writeUInt16LE(1,20);b.writeUInt16LE(1,22)
+ b.writeUInt32LE(24000,24);b.writeUInt32LE(48000,28);b.writeUInt16LE(2,32);b.writeUInt16LE(16,34);b.write('data',36);b.writeUInt32LE(48000,40)
+ for(let i=0;i<24000;i++)b.writeInt16LE(Math.round(9800*Math.exp(-i/2500)*Math.sin(.11*i)),44+i*2)
+ return {name:'test.wav',mimeType:'audio/wav',buffer:b}
+}
+verify(async(p,origin)=>{
+ const click=s=>p.locator(s).click(), fill=(s,v)=>p.locator(s).fill(v)
+ const waitReady=async n=>p.waitForFunction(n=>typeof ready!=='undefined'&&ready&&style.n===n,n)
+ const snap=k=>p.screenshot({path:path.join(output,k+'.png')})
+ const field='#parts textarea'
+ const save=async(btn,ext)=>{
+   const file=p.waitForEvent('download',{timeout:65000})
+   await click(btn)
+   const d=await file
+   ok('filename '+ext,d.suggestedFilename().endsWith(ext))
+   await d.saveAs(path.join(output,'export'+ext))
+ }
+ try{
+ await p.goto(origin+'/index.html?lang=zh')
+ await waitReady(85)
+ await snap('start')
+ ok('all',await p.locator('.tile').count()===133)
+ for(const [w,h] of [[942,550],[1050,650],[1280,720],[1920,1080]]){
+  await p.setViewportSize({width:w,height:h});await p.waitForTimeout(80)
+  const metrics=await p.evaluate(()=>({
+    x:document.documentElement.scrollWidth-innerWidth,
+    fit:[...document.querySelectorAll('.tabs,.topLeft,.libHead,.transport,.headActions,#styleControls,.timeline,header,.captionTools,.partMeta,.filters,.docName')].every(e=>e.scrollWidth-e.clientWidth<4),
+    video:document.getElementById('artboard').clientWidth}))
+  ok(w+' responsive '+JSON.stringify(metrics),metrics.x<=0&&metrics.fit&&metrics.video>290)
+ }
+ await p.setViewportSize({width:1440,height:886})
+ await click('#play')
+ await p.waitForTimeout(680);await click('#play')
+ ok('animated',await p.evaluate(()=>!playing&&at>7.2))
+ await click('#full');await p.keyboard.press('Escape')
+ ok('preview',await p.evaluate(()=>!document.body.classList.contains('large')))
+ await click('.tile .fav >> nth=0');await click('#likes')
+ ok('favorite',await p.locator('.tile').count()===1)
+ await click('#likes');await p.locator('#category').selectOption('1')
+ ok('category',await p.locator('.tile').count()===11)
+ await p.locator('#category').selectOption('0');await fill('#find','131')
+ await click('[data-id="131"]');await waitReady(131)
+ await click('#language')
+ ok('English',await p.locator('#export').innerText().then(x=>x.includes('Export')))
+ await click('[data-ratio="9:16"]');await waitReady(131)
+ ok('portrait',await p.evaluate(()=>scene.meta.height===1920))
+ await click('#batch');await fill('#popup textarea','Wind\nCloud\nBird\nTravel\nHome')
+ await click('#actions .primary')
+ ok('batch',await p.locator(field).first().inputValue()==='Wind')
+ await click('#undo');await waitReady(131)
+ ok('undo',await p.locator(field).first().inputValue()!=='Wind')
+ await click('#redo');await waitReady(131)
+ ok('redo',await p.locator(field).first().inputValue()==='Wind')
+ ok('style closed by default',await p.evaluate(()=>!$('styleControls').open&&$('fontSample').textContent.includes('48')))
+ await click('#styleControls summary')
+ await click('[data-color="#ffe474"]');await click('[data-pos="top"]');await click('[data-bg="box"]')
+ await p.locator('#font').selectOption('serif')
+ ok('style summary updates',await p.evaluate(()=>$('ink').style.backgroundColor==='rgb(255, 228, 116)'&&$('fontSample').textContent.includes('Serif')))
+ await fill('#length','4');await p.locator('#length').press('Enter')
+ ok('settings',await p.evaluate(()=>project.font==='serif'&&project.color==='#ffe474'&&project.position==='top'&&project.backdrop==='box'&&project.duration===4))
+ await fill('#name','Offline test')
+ await click('[data-tab="visual"]')
+ await p.locator('#imageFile').setInputFiles(path.resolve('ui/kit/covers/120.webp'))
+ await p.waitForFunction(()=>!!picture)
+ await click('#align [data-index="4"]')
+ ok('image',await p.evaluate(()=>project.x===.5&&project.y===.5))
+ await snap('image')
+ await click('[data-tab="audio"]');await p.locator('#audioFile').setInputFiles(testSound())
+ await p.waitForFunction(()=>!!track)
+ await click('#loopAudio')
+ ok('audio',await p.evaluate(()=>project.loopAudio&&track.length===48000&&!$('soundtrack').hidden&&$('soundtrack').querySelector('canvas')!==null))
+ await snap('audio')
+ await click('#fileToggle');await save('#save','.frameloom')
+ const file=path.join(output,'export.frameloom'),read=JSON.parse(fs.readFileSync(file))
+ ok('self-contained',read.image.startsWith('data:image/webp')&&read.audio.startsWith('data:audio/wav')&&read.name==='Offline test')
+ await click('#export');await p.locator('#res').selectOption('720');await p.locator('#fps').selectOption('30')
+ await save('#beginExport','.mp4')
+ await click('#fileToggle');await click('#new');await click('#actions .primary');await waitReady(131)
+ ok('fresh',await p.evaluate(()=>!track&&!picture&&project.duration===24&&$('soundtrack').hidden))
+ await p.locator('#projectFile').setInputFiles(file)
+ await click('#actions .primary');await waitReady(131)
+ ok('restored',await p.evaluate(()=>!!track&&!!picture&&project.name==='Offline test'&&project.lines[0]==='Wind'))
+ await p.waitForTimeout(680)
+ await p.reload();await waitReady(131)
+ ok('autosave',await p.evaluate(()=>!!track&&!!picture&&project.name==='Offline test'&&project.lines[0]==='Wind'&&fav.has(85)))
+ for(const sample of [null,{...read,n:'../'},{...read,image:'https://example.invalid'},{...read,audio:'data:text/html;base64,AAAA'}]){
+  const value=await p.evaluate(v=>{try{valid(v);return false}catch{return true}},sample)
+  ok('bad input',value)
+ }
+ await p.locator('#projectFile').setInputFiles({name:'bad.frameloom',mimeType:'application/octet-stream',buffer:Buffer.from('{')} )
+ await p.locator('dialog[open]').waitFor();await click('#close')
+ await fill('#find','085');await click('[data-id="85"]');await waitReady(85)
+ await click('[data-tab="visual"]')
+ await p.locator('#labelList input').first().fill('Label test')
+ await p.waitForFunction(()=>!renderTask)
+ ok('live labels',await p.evaluate(()=>project.labels.some(a=>a[1]==='Label test')))
+ await click('#export');await click('#beginExport');await click('#actions button')
+ await p.waitForFunction(()=>!processing&&!popup.open)
+ ok('cancel',await p.evaluate(()=>ready&&scene.meta.width===1920))
+ await click('#fileToggle');await click('#licenses')
+ await p.waitForFunction(()=>document.querySelector('#content pre').textContent.includes('Crazy Mei'))
+ ok('credits',await p.locator('#content pre').innerText().then(x=>x.includes('Rob Holland')&&x.includes('three.js')&&x.includes('Vanilagy')))
+ await click('#close');await click('#language');await snap('end')
+ console.log('passed',checks.length)
+ }catch(e){console.error('at',checks.slice(-1),e.message);await snap('failed');throw e}
+ finally{fs.writeFileSync(path.join(output,'checks.json'),JSON.stringify(checks,null,2))}
+}).catch(e=>{process.exitCode=1;console.error(e.stack.slice(0,350))})
+
