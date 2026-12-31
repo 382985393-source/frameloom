@@ -14,7 +14,15 @@ FrameLoom v0.2.3 matches keywords to existing animation clips and animated text.
 
 ### Which Windows systems can run FrameLoom?
 
-Use Windows 10 or 11 x64 with the WebView2 Runtime and .NET Framework 4.8 installed. Extract the complete portable Windows ZIP and open FrameLoom.exe for the English interface.
+FrameLoom runs on Windows 10 or 11 x64 with the WebView2 Runtime and .NET Framework 4.8 installed. Extract the complete portable Windows ZIP and open FrameLoom.exe for the English interface.
+
+### Why does the narration still read the old captions?
+
+After editing captions or shot duration in FrameLoom, regenerate the narration in Audio and preview the timing again. Importing a local audio file replaces the existing narration track.
+
+### How do I save an editable project and export a 1080p MP4?
+
+Press Ctrl+S in FrameLoom to save a .frameloom project with its images and audio. Press Ctrl+E and choose 1080p at 24 or 30 fps for the MP4. Reopen the project with Ctrl+O for later edits. Check the embedded media before sharing the project.
 
 ## Start
 
